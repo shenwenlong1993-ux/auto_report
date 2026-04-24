@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Generated outputs
+output/
+
+# Downloaded data
+downloads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

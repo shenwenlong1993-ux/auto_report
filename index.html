@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>qeubee · 转债日报 | 2026.04.21 · akshare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0E17;
+    --ink-2:#141924;
+    --ink-3:#1E2535;
+    --gold:#C9A961;
+    --gold-soft:#E8D9A8;
+    --qe-green:#34D399;
+    --qe-lime:#C7F284;
+    --qe-orange:#F59E0B;
+    --cream:#FAF8F3;
+    --cream-2:#F2ECDD;
+    --line:#D9D1C0;
+    --line-soft:#E8E2D1;
+    --up:#C8392E;
+    --up-bg:#FBEBE9;
+    --up-soft:#E87672;
+    --down:#0D7A5F;
+    --down-bg:#E6F1ED;
+    --down-soft:#4EA88F;
+    --neu:#8B8578;
+    --muted:#6B6458;
+    --text:#1A1A1A;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{
+    background:#E8E4D5;
+    font-family:"Noto Sans SC",-apple-system,sans-serif;
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+  }
+  body{
+    padding:40px 20px;
+    min-height:100vh;
+  }
+  .report{
+    width:960px;
+    margin:0 auto;
+    background:var(--cream);
+    box-shadow:0 20px 80px rgba(10,14,23,0.25);
+    position:relative;
+  }
+  .header{
+    background:#000;
+    color:var(--cream);
+    padding:36px 44px 32px;
+    position:relative;
+    overflow:hidden;
+  }
+  .header::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--qe-lime) 0%,var(--qe-green) 50%,var(--qe-orange) 100%);
+  }
+  .header::after{
+    content:"";
+    position:absolute;
+    bottom:0;left:44px;right:44px;height:1px;
+    background:linear-gradient(90deg,transparent 0%,var(--gold) 50%,transparent 100%);
+    opacity:0.3;
+  }
+  .header-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:28px;
+    padding-bottom:22px;
+    border-bottom:1px solid rgba(201,169,97,0.25);
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:16px;
+  }
+  .brand-logo{
+    height:44px;
+    display:block;
+  }
+  .brand-divider{
+    width:1px;
+    height:34px;
+    background:rgba(201,169,97,0.4);
+  }
+  .brand-sub{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:12px;
+    color:rgba(232,217,168,0.75);
+    letter-spacing:2.5px;
+    line-height:1.4;
+  }
+  .brand-sub-zh{
+    font-family:"Noto Serif SC",serif;
+    font-size:11px;
+    color:rgba(232,217,168,0.65);
+    letter-spacing:3px;
+    margin-top:3px;
+    font-weight:400;
+  }
+  .brand-subtitle{
+    font-family:"Noto Serif SC",serif;
+    font-size:16px;
+    font-weight:600;
+    color:var(--gold);
+    letter-spacing:4px;
+    line-height:1.3;
+  }
+  .brand-subtitle-en{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:11px;
+    color:rgba(232,217,168,0.55);
+    letter-spacing:2px;
+    margin-top:3px;
+    font-weight:400;
+  }
+  .header-meta{
+    text-align:right;
+    font-family:"JetBrains Mono",monospace;
+  }
+  .header-meta .date{
+    font-size:17px;
+    color:var(--gold);
+    letter-spacing:1.8px;
+    font-weight:500;
+  }
+  .header-meta .date-zh{
+    font-family:"Noto Serif SC",serif;
+    font-size:11px;
+    color:rgba(232,217,168,0.55);
+    margin-top:5px;
+    letter-spacing:3px;
+  }
+  .title-zone{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+  }
+  .title-zh{
+    font-family:"Noto Serif SC",serif;
+    font-size:48px;
+    font-weight:900;
+    line-height:1;
+    letter-spacing:4px;
+    background:linear-gradient(135deg,#FFF 0%,var(--gold) 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+  }
+  .title-brand{
+    font-family:"Cormorant Garamond",serif;
+    font-size:44px;
+    font-weight:700;
+    font-style:normal;
+    letter-spacing:0;
+    margin-right:10px;
+    vertical-align:baseline;
+  }
+  .title-en{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:16px;
+    color:var(--gold-soft);
+    letter-spacing:3px;
+    margin-top:10px;
+    opacity:0.8;
+  }
+  .title-badge{
+    padding:8px 18px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    font-size:12px;
+    letter-spacing:3px;
+    font-family:"Noto Serif SC",serif;
+  }
+  .summary{
+    padding:30px 44px 26px;
+    background:var(--cream-2);
+    border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  .summary-label{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:13px;
+    color:var(--gold);
+    letter-spacing:2px;
+    margin-bottom:10px;
+  }
+  .summary-text{
+    font-family:"Noto Serif SC",serif;
+    font-size:17px;
+    line-height:1.85;
+    color:var(--ink);
+    font-weight:500;
+  }
+  .summary-text .hl{
+    color:var(--up);
+    font-weight:700;
+    border-bottom:1.5px solid var(--up);
+    padding-bottom:1px;
+  }
+  .summary-text .hl-g{
+    color:var(--gold);
+    font-weight:700;
+  }
+  .summary-text .hl-d{
+    color:var(--down);
+    font-weight:700;
+    border-bottom:1.5px solid var(--down);
+    padding-bottom:1px;
+  }
+  .section{
+    padding:34px 44px;
+    border-bottom:1px solid var(--line);
+  }
+  .section:last-of-type{border-bottom:none;}
+  .sec-head{
+    display:flex;
+    align-items:center;
+    margin-bottom:24px;
+    gap:14px;
+  }
+  .sec-num{
+    font-family:"Cormorant Garamond",serif;
+    font-size:38px;
+    font-weight:600;
+    color:var(--gold);
+    font-style:italic;
+    line-height:1;
+  }
+  .sec-title{
+    font-family:"Noto Serif SC",serif;
+    font-size:24px;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:2px;
+  }
+  .sec-sub{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:13px;
+    color:var(--muted);
+    letter-spacing:2px;
+    margin-left:auto;
+  }
+  .sec-divider{
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg,var(--gold) 0%,transparent 100%);
+    margin-left:12px;
+  }
+  .index-hero{
+    background:linear-gradient(135deg,var(--ink) 0%,var(--ink-3) 100%);
+    color:var(--cream);
+    padding:28px;
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(201,169,97,0.2);
+  }
+  .index-hero::before{
+    content:"CONVERTIBLE BOND INDEX";
+    position:absolute;
+    top:16px;right:22px;
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:11px;
+    color:rgba(201,169,97,0.5);
+    letter-spacing:3px;
+  }
+  .index-name{
+    font-family:"Noto Serif SC",serif;
+    font-size:15px;
+    color:var(--gold);
+    letter-spacing:2px;
+    margin-bottom:12px;
+  }
+  .index-value-row{
+    display:flex;
+    align-items:baseline;
+    gap:18px;
+    margin-bottom:8px;
+  }
+  .index-value{
+    font-family:"JetBrains Mono",monospace;
+    font-size:52px;
+    font-weight:700;
+    color:var(--cream);
+    letter-spacing:-1px;
+  }
+  .index-chg{
+    font-family:"JetBrains Mono",monospace;
+    font-size:17px;
+    color:var(--up-soft);
+    font-weight:500;
+  }
+  .index-chg .arrow{font-size:12px;}
+  .index-sub{
+    font-family:"JetBrains Mono",monospace;
+    font-size:13px;
+    color:rgba(250,248,243,0.65);
+    margin-top:4px;
+  }
+  .index-sub .amt{
+    color:var(--gold);
+    font-weight:600;
+  }
+  .index-sparkline{
+    margin-top:14px;
+    height:56px;
+    width:100%;
+  }
+  .index-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:0;
+    margin-top:22px;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .ig-cell{
+    padding:18px 18px;
+    border-right:1px solid var(--line-soft);
+    background:#fdfcf7;
+  }
+  .ig-cell:last-child{border-right:none;}
+  .ig-label{
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:1px;
+    margin-bottom:8px;
+  }
+  .ig-value{
+    font-family:"JetBrains Mono",monospace;
+    font-size:26px;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1;
+  }
+  .ig-chg{
+    font-family:"JetBrains Mono",monospace;
+    font-size:12px;
+    margin-top:6px;
+    letter-spacing:0.3px;
+  }
+  .ig-chg.up{color:var(--up);}
+  .ig-chg.down{color:var(--down);}
+  .ig-chg.neu{color:var(--muted);}
+  .context-box{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .ctx-card{
+    padding:16px 18px;
+    background:#fff;
+    border:1px solid var(--line-soft);
+    border-left:3px solid var(--gold);
+  }
+  .ctx-title{
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:1px;
+    margin-bottom:8px;
+  }
+  .ctx-body{
+    font-size:13px;
+    line-height:1.7;
+    color:var(--ink);
+  }
+  .ctx-body .num{
+    font-family:"JetBrains Mono",monospace;
+    font-weight:600;
+    color:var(--down);
+  }
+  .dist-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:14px;
+  }
+  .dist-col{
+    background:#fff;
+    border:1px solid var(--line-soft);
+    padding:18px 16px 16px;
+  }
+  .dist-head{
+    font-family:"Noto Serif SC",serif;
+    font-size:14px;
+    font-weight:600;
+    color:var(--ink);
+    letter-spacing:2px;
+    margin-bottom:14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--gold);
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+  }
+  .dist-head-en{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:11px;
+    color:var(--gold);
+    letter-spacing:1px;
+    font-weight:400;
+  }
+  .dist-top-3{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:4px;
+    margin-bottom:16px;
+    padding:10px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .dist-top-3 .cell{text-align:center;}
+  .dist-top-3 .n{
+    font-family:"JetBrains Mono",monospace;
+    font-size:26px;
+    font-weight:700;
+    line-height:1;
+  }
+  .dist-top-3 .n.up{color:var(--up);}
+  .dist-top-3 .n.flat{color:var(--neu);}
+  .dist-top-3 .n.down{color:var(--down);}
+  .dist-top-3 .l{
+    font-size:11px;
+    color:var(--muted);
+    margin-top:4px;
+  }
+  .dist-top-3 .p{
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;
+    margin-top:3px;
+    font-weight:500;
+  }
+  .dist-top-3 .p.up{color:var(--up);}
+  .dist-top-3 .p.flat{color:var(--neu);}
+  .dist-top-3 .p.down{color:var(--down);}
+  .dist-top-single{
+    text-align:center;
+    padding:10px 0 16px;
+    margin-bottom:10px;
+    border-bottom:1px dashed var(--line);
+  }
+  .dist-top-single .n{
+    font-family:"JetBrains Mono",monospace;
+    font-size:32px;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1;
+  }
+  .dist-top-single .l{
+    font-size:11px;
+    color:var(--muted);
+    margin-top:6px;
+    letter-spacing:1px;
+  }
+  .dist-top-single .chg{
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;
+    margin-top:4px;
+    font-weight:500;
+  }
+  .dist-top-single .chg.up{color:var(--up);}
+  .dist-top-single .chg.down{color:var(--down);}
+  .bar-row{
+    display:grid;
+    grid-template-columns:50px 1fr 26px;
+    gap:8px;
+    align-items:center;
+    padding:4px 0;
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;
+  }
+  .bar-row .tick{
+    color:var(--muted);
+    text-align:right;
+  }
+  .bar-row .bar-track{
+    height:11px;
+    background:#F5F2E8;
+    position:relative;
+    border-radius:2px;
+    overflow:hidden;
+  }
+  .bar-row .bar-fill{
+    height:100%;
+    border-radius:2px;
+  }
+  .bar-row .num{
+    text-align:right;
+    color:var(--ink);
+    font-weight:600;
+  }
+  .bar-up-5{background:linear-gradient(90deg,#9E1F17 0%,#C8392E 100%);}
+  .bar-up-3{background:linear-gradient(90deg,#B8362C 0%,#D85B4F 100%);}
+  .bar-up-1{background:linear-gradient(90deg,#D85B4F 0%,#E87672 100%);}
+  .bar-up-0{background:linear-gradient(90deg,#E87672 0%,#F4A3A0 100%);}
+  .bar-down-0{background:linear-gradient(90deg,#86C9B4 0%,#4EA88F 100%);}
+  .bar-down-1{background:linear-gradient(90deg,#4EA88F 0%,#2E9377 100%);}
+  .bar-down-3{background:linear-gradient(90deg,#2E9377 0%,#0D7A5F 100%);}
+  .bar-down-5{background:linear-gradient(90deg,#0D7A5F 0%,#075038 100%);}
+  .bar-price-0{background:linear-gradient(90deg,#E87672 0%,#D85B4F 100%);}
+  .bar-price-1{background:linear-gradient(90deg,#F2BF84 0%,#E8A065 100%);}
+  .bar-price-2{background:linear-gradient(90deg,#C7D9EA 0%,#9EC0DC 100%);}
+  .bar-price-3{background:linear-gradient(90deg,#6B9DC9 0%,#4A7FB0 100%);}
+  .bar-price-4{background:linear-gradient(90deg,#2E5F8F 0%,#1E4570 100%);}
+  .bar-price-5{background:linear-gradient(90deg,#1E4570 0%,#0A1F3E 100%);}
+  .bar-prem-neg{background:linear-gradient(90deg,#D85B4F 0%,#B8362C 100%);}
+  .bar-prem-0{background:linear-gradient(90deg,#F2BF84 0%,#E8A065 100%);}
+  .bar-prem-1{background:linear-gradient(90deg,#E8C656 0%,#D4B13D 100%);}
+  .bar-prem-3{background:linear-gradient(90deg,#9EC0DC 0%,#6B9DC9 100%);}
+  .bar-prem-5{background:linear-gradient(90deg,#6B9DC9 0%,#4A7FB0 100%);}
+  .bar-prem-10{background:linear-gradient(90deg,#8B7CB8 0%,#6A5A9E 100%);}
+  .sector-note{
+    background:linear-gradient(135deg,#FFF9E6 0%,#FFF5D4 100%);
+    border:1px solid var(--gold-soft);
+    padding:12px 16px;
+    font-size:13px;
+    color:var(--ink-2);
+    margin-bottom:18px;
+    line-height:1.7;
+  }
+  .sector-note strong{color:var(--gold);font-family:"Noto Serif SC",serif;}
+  .sector-wrap{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .sector-col{
+    background:#fff;
+    border:1px solid var(--line-soft);
+    overflow:hidden;
+  }
+  .sector-col-head{
+    padding:11px 16px;
+    font-size:13px;
+    letter-spacing:2px;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-family:"Noto Serif SC",serif;
+    font-weight:500;
+  }
+  .sector-col-head.up{background:linear-gradient(90deg,#C8392E 0%,#9E1F17 100%);}
+  .sector-col-head.down{background:linear-gradient(90deg,#0D7A5F 0%,#075038 100%);}
+  .sector-col-head span:last-child{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:11px;
+    letter-spacing:1px;
+    opacity:0.8;
+  }
+  .sector-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:8px;
+    padding:14px;
+  }
+  .sector-chip{
+    padding:10px 8px;
+    text-align:center;
+    border:1px solid;
+    border-left-width:3px;
+    position:relative;
+    transition:transform 0.2s;
+  }
+  .sector-chip.up{
+    border-color:var(--up);
+    background:linear-gradient(135deg,#FADDD8 0%,#F1B5AC 100%);
+  }
+  .sector-chip.up::before{
+    content:"";
+    position:absolute;
+    top:0;right:0;
+    width:0;height:0;
+    border-style:solid;
+    border-width:0 10px 10px 0;
+    border-color:transparent #9E1F17 transparent transparent;
+    opacity:0.6;
+  }
+  .sector-chip.down{
+    border-color:var(--down);
+    background:linear-gradient(135deg,#D5E7DD 0%,#A3CDB7 100%);
+  }
+  .sector-chip.down::before{
+    content:"";
+    position:absolute;
+    bottom:0;right:0;
+    width:0;height:0;
+    border-style:solid;
+    border-width:0 0 10px 10px;
+    border-color:transparent transparent #075038 transparent;
+    opacity:0.6;
+  }
+  .sector-chip-name{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.5px;
+    margin-bottom:4px;
+  }
+  .sector-chip.up .sector-chip-name{color:#5C1108;}
+  .sector-chip.down .sector-chip-name{color:#063827;}
+  .sector-chip-pct{
+    font-family:"JetBrains Mono",monospace;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:0.3px;
+  }
+  .sector-chip.up .sector-chip-pct{color:#8B1F14;}
+  .sector-chip.down .sector-chip-pct{color:#054A34;}
+  .rank-wrap{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:14px;
+  }
+  .rank-col{
+    border:1px solid var(--line);
+    background:#fff;
+  }
+  .rank-head{
+    padding:11px 14px;
+    font-size:13px;
+    letter-spacing:2px;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-family:"Noto Serif SC",serif;
+    font-weight:500;
+  }
+  .rank-head.up{background:linear-gradient(90deg,#C8392E 0%,#9E1F17 100%);}
+  .rank-head.down{background:linear-gradient(90deg,#0D7A5F 0%,#075038 100%);}
+  .rank-head.turnover{background:linear-gradient(90deg,#1E2535 0%,#0A0E17 100%);}
+  .rank-head span:last-child{
+    font-family:"Cormorant Garamond",serif;
+    font-style:italic;
+    font-size:11px;
+    letter-spacing:1px;
+    opacity:0.8;
+  }
+  .rank-row{
+    padding:10px 14px;
+    border-bottom:1px dotted var(--line-soft);
+    display:grid;
+    grid-template-columns:18px 1fr auto;
+    gap:8px;
+    align-items:center;
+  }
+  .rank-row:last-child{border-bottom:none;}
+  .rank-idx{
+    font-family:"Cormorant Garamond",serif;
+    font-size:16px;
+    font-weight:600;
+    color:var(--gold);
+    font-style:italic;
+  }
+  .rank-name{
+    font-size:13px;
+    font-weight:500;
+    color:var(--ink);
+  }
+  .rank-code{
+    font-family:"JetBrains Mono",monospace;
+    font-size:10px;
+    color:var(--muted);
+    margin-top:2px;
+  }
+  .rank-pct{
+    font-family:"JetBrains Mono",monospace;
+    font-size:14px;
+    font-weight:700;
+    text-align:right;
+  }
+  .rank-pct.up{color:var(--up);}
+  .rank-pct.down{color:var(--down);}
+  .rank-pct.neu{color:var(--ink);}
+  .rank-price{
+    font-family:"JetBrains Mono",monospace;
+    font-size:10px;
+    color:var(--muted);
+    margin-top:2px;
+  }
+  .clause-note{
+    background:linear-gradient(135deg,#FFF9E6 0%,#FFF5D4 100%);
+    border:1px solid var(--gold-soft);
+    padding:12px 16px;
+    font-size:13px;
+    color:var(--ink-2);
+    margin-bottom:18px;
+    line-height:1.7;
+  }
+  .clause-note strong{color:var(--gold);font-family:"Noto Serif SC",serif;}
+  .clause-note .num{font-family:"JetBrains Mono",monospace;font-weight:600;}
+  .clause-quad{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .quad-card{
+    background:#fff;
+    border:1px solid var(--line-soft);
+    overflow:hidden;
+  }
+  .quad-head{
+    padding:11px 16px;
+    color:#fff;
+    font-family:"Noto Serif SC",serif;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:2.5px;
+  }
+  .quad-head.redeem{background:linear-gradient(90deg,#C8392E 0%,#9E1F17 100%);}
+  .quad-head.downward{background:linear-gradient(90deg,#0D7A5F 0%,#075038 100%);}
+  .quad-head.no-redeem{background:linear-gradient(90deg,#E8A065 0%,#C77F45 100%);}
+  .quad-head.no-downward{background:linear-gradient(90deg,#7D7266 0%,#5B5348 100%);}
+  .quad-body{padding:14px 16px;}
+  .quad-item{
+    padding:10px 0;
+    border-bottom:1px dashed var(--line-soft);
+  }
+  .quad-item:last-child{border-bottom:none;}
+  .quad-item-head{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin-bottom:4px;
+  }
+  .quad-item-name{
+    font-size:14px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .quad-item-code{
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;
+    color:var(--muted);
+  }
+  .quad-item-title{
+    font-size:12.5px;
+    color:var(--ink-2);
+    line-height:1.55;
+  }
+  .pri-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .pri-block{
+    background:#fff;
+    border:1px solid var(--line-soft);
+    padding:18px;
+  }
+  .pri-block-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:14px;
+    padding-bottom:10px;
+    border-bottom:1px dashed var(--line);
+  }
+  .pri-block-title{
+    font-family:"Noto Serif SC",serif;
+    font-size:15px;
+    font-weight:600;
+    color:var(--ink);
+    letter-spacing:1px;
+  }
+  .pri-block-count{
+    font-family:"JetBrains Mono",monospace;
+    font-size:12px;
+    color:var(--gold);
+  }
+  .pri-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px 0;
+    border-bottom:1px dotted var(--line-soft);
+    font-size:13px;
+  }
+  .pri-item:last-child{border-bottom:none;}
+  .pri-item-name{
+    color:var(--ink);
+    font-weight:500;
+  }
+  .pri-item-code{
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;
+    color:var(--muted);
+    margin-left:8px;
+  }
+  .pri-item-meta{
+    font-family:"JetBrains Mono",monospace;
+    font-size:12px;
+    color:var(--muted);
+  }
+  .pri-item-meta.amt{
+    color:var(--ink-2);
+    font-weight:600;
+  }
+  .view-box{
+    background:linear-gradient(135deg,#F5F0E3 0%,var(--cream-2) 100%);
+    padding:24px 30px;
+    border-left:4px solid var(--gold);
+    position:relative;
+  }
+  .view-box::before{
+    content:"\201C";
+    position:absolute;
+    top:-10px;left:18px;
+    font-family:"Cormorant Garamond",serif;
+    font-size:88px;
+    color:var(--gold);
+    opacity:0.3;
+    line-height:1;
+  }
+  .view-title{
+    font-family:"Noto Serif SC",serif;
+    font-size:17px;
+    font-weight:700;
+    color:var(--ink);
+    margin-bottom:12px;
+    letter-spacing:1px;
+  }
+  .view-text{
+    font-size:14px;
+    line-height:1.9;
+    color:var(--ink-2);
+    text-align:justify;
+  }
+  .view-text p{margin-bottom:8px;}
+  .view-text p:last-child{margin-bottom:0;}
+  .view-text strong{
+    color:var(--up);
+    font-weight:600;
+  }
+  .view-meta{
+    margin-top:16px;
+    padding-top:12px;
+    border-top:1px dashed var(--line);
+    font-size:12px;
+    color:var(--muted);
+    font-family:"Noto Serif SC",serif;
+    text-align:right;
+    letter-spacing:1px;
+  }
+  .tmr-wrap{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:9px;
+  }
+  .tmr-row{
+    display:grid;
+    grid-template-columns:70px 1fr;
+    gap:18px;
+    padding:12px 16px;
+    background:#fff;
+    border-left:3px solid var(--gold);
+    align-items:center;
+  }
+  .tmr-time{
+    font-family:"JetBrains Mono",monospace;
+    font-size:12px;
+    color:var(--gold);
+    font-weight:600;
+    letter-spacing:1px;
+  }
+  .tmr-content{
+    font-size:13.5px;
+    color:var(--ink);
+    line-height:1.6;
+  }
+  .tmr-content .tag{
+    display:inline-block;
+    padding:2px 8px;
+    background:var(--ink);
+    color:var(--cream);
+    font-size:11px;
+    margin-right:8px;
+    letter-spacing:1px;
+    font-family:"Noto Serif SC",serif;
+  }
+  .tmr-content .tag.tag-issue{background:var(--gold);color:var(--ink);}
+  .tmr-content .tag.tag-list{background:#2F2F2F;}
+  .tmr-content .tag.tag-last{background:var(--up);}
+  .footer{
+    background:#000;
+    color:var(--cream);
+    padding:32px 44px 26px;
+    position:relative;
+  }
+  .footer::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,var(--qe-lime) 0%,var(--qe-green) 50%,var(--qe-orange) 100%);
+  }
+  .footer-top{
+    display:grid;
+    grid-template-columns:1fr 104px;
+    gap:28px;
+    align-items:center;
+    margin-bottom:20px;
+  }
+  .footer-brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:12px;
+  }
+  .footer-logo{
+    height:30px;
+  }
+  .footer-title{
+    font-family:"Noto Serif SC",serif;
+    font-size:15px;
+    color:var(--gold);
+    letter-spacing:2px;
+  }
+  .footer-sub{
+    font-size:12px;
+    color:rgba(232,217,168,0.7);
+    line-height:1.75;
+    margin-top:8px;
+  }
+  .qr-box{
+    width:104px;height:104px;
+    background:var(--cream);
+    padding:6px;
+    position:relative;
+  }
+  .qr-pattern{
+    width:100%;height:100%;
+    background:
+      linear-gradient(90deg,#000 10%,transparent 10%,transparent 20%,#000 20%,#000 30%,transparent 30%,transparent 50%,#000 50%,#000 60%,transparent 60%,transparent 70%,#000 70%,#000 90%,transparent 90%),
+      linear-gradient(0deg,#000 10%,transparent 10%,transparent 20%,#000 20%,#000 30%,transparent 30%,transparent 40%,#000 40%,#000 50%,transparent 50%,transparent 60%,#000 60%,#000 70%,transparent 70%,transparent 80%,#000 80%,#000 90%,transparent 90%);
+    position:relative;
+  }
+  .qr-pattern::before,.qr-pattern::after{
+    content:"";position:absolute;
+    width:24px;height:24px;
+    background:var(--cream);
+    border:4px solid #000;
+  }
+  .qr-pattern::before{top:4px;left:4px;}
+  .qr-pattern::after{top:4px;right:4px;}
+  .qr-label{
+    text-align:center;
+    font-size:10px;
+    color:var(--muted);
+    margin-top:4px;
+    letter-spacing:1px;
+  }
+  .disclaimer{
+    font-size:11px;
+    line-height:1.75;
+    color:rgba(250,248,243,0.5);
+    padding-top:16px;
+    border-top:1px solid rgba(201,169,97,0.2);
+  }
+  .footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:16px;
+    padding-top:14px;
+    border-top:1px solid rgba(201,169,97,0.15);
+    font-size:11px;
+    color:rgba(232,217,168,0.5);
+    letter-spacing:1px;
+    font-family:"JetBrains Mono",monospace;
+  }
+  .spark-line{fill:none;stroke:var(--gold);stroke-width:1.5;}
+  .spark-area{fill:url(#sparkGrad);opacity:0.3;}
+  @media(max-width:1000px){
+    body{padding:0;}
+    .report{width:100%;}
+  }
+</style>
+</head>
+<body>
+<div class="report">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="QBlogo2.png" class="brand-logo" alt="QB">
+      </div>
+      <div class="header-meta">
+        <div class="date">2026 · 04 · 21</div>
+        <div class="date-zh">星 期 二</div>
+      </div>
+    </div>
+    <div class="title-zone">
+      <div>
+        <div class="title-zh">转债日报</div>
+      </div>
+      <div class="title-badge">收盘复盘</div>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    <div class="summary-label">&mdash; TODAY AT A GLANCE &mdash;</div>
+    <div class="summary-text">
+      A股探底回升三大指数集体收红，沪指 <span class="hl">+0.07%</span>、创业板指 <span class="hl">+0.31%</span>，两市成交 <span class="hl-g">2.41 万亿</span>缩量 1702 亿；<br>
+      液冷服务器 / AI 算力集体走弱，英维克一字跌停；绿电、商业航天、工业气体领涨；<br>
+      闻泰、宏图、龙大转债持续跌破面值，市场关注低价券信用风险；亿纬转债 <span class="hl-g">今日</span>停止交易。
+    </div>
+  </div>
+
+  <!-- 01 MARKET OVERVIEW -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <div class="sec-title">市场总览</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="index-hero">
+      <div class="index-name">中证转债指数  ·  000832.CSI</div>
+      <div class="index-value-row">
+        <div class="index-value">514.44</div>
+        <div class="index-chg"><span class="arrow">&#9660;</span> &minus;1.84 &nbsp;/&nbsp; &minus;0.36%</div>
+      </div>
+      <div class="index-sub">
+        <span class="amt">成交额 1348.88 亿</span>
+        &nbsp;&middot;&nbsp; 开 515.42
+        &nbsp;&middot;&nbsp; 高 516.27
+        &nbsp;&middot;&nbsp; 低 513.88
+        &nbsp;&middot;&nbsp; 前收 516.28
+      </div>
+      <svg class="index-sparkline" viewBox="0 0 600 56" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="sparkGrad" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#C9A961" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#C9A961" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <polyline class="spark-area" points="0,56 0,4.0 40,44.9 80,42.1 120,52.0 160,47.3 200,30.8 240,32.5 280,44.3 320,40.3 360,32.5 400,8.9 440,15.0 480,33.0 520,29.2 560,20.7 600,26.4 600,56"/>
+        <polyline class="spark-line" points="0,4.0 40,44.9 80,42.1 120,52.0 160,47.3 200,30.8 240,32.5 280,44.3 320,40.3 360,32.5 400,8.9 440,15.0 480,33.0 520,29.2 560,20.7 600,26.4"/>
+        <line x1="0" y1="-5.6" x2="600" y2="-5.6" stroke="rgba(232,217,168,0.2)" stroke-width="0.5" stroke-dasharray="2,2"/>
+      </svg>
+      <div style="display:flex;justify-content:space-between;margin-top:4px;font-size:10px;color:rgba(232,217,168,0.4);font-family:'JetBrains Mono',monospace;letter-spacing:1px;">
+        <span>09:30</span><span>10:30</span><span>11:30 / 13:00</span><span>14:00</span><span>15:00</span>
+      </div>
+    </div>
+
+    <div class="index-grid">
+      <div class="ig-cell">
+        <div class="ig-label">转债价格中位数（元）</div>
+        <div class="ig-value">134.49</div>
+        <div class="ig-chg down">&#9660; &minus;1.31  /  &minus;0.97%</div>
+      </div>
+      <div class="ig-cell">
+        <div class="ig-label">溢价率中位数</div>
+        <div class="ig-value">37.97%</div>
+        <div class="ig-chg down">&#9660; &minus;0.11 pct  /  &minus;0.30%</div>
+      </div>
+      <div class="ig-cell">
+        <div class="ig-label">市场成交额（亿元）</div>
+        <div class="ig-value">1348.88</div>
+        <div class="ig-chg up">&#9650; +562.81  /  +71.60%</div>
+      </div>
+    </div>
+
+    <div class="context-box">
+      <div class="ctx-card">
+        <div class="ctx-title">权益市场 · 正股联动</div>
+        <div class="ctx-body">
+          沪指 <span class="num" style="color:var(--up)">+0.07%</span>&nbsp;午后探底回升<br>
+          创业板指 <span class="num" style="color:var(--up)">+0.31%</span>&nbsp;盘中曾跌 1.5%<br>
+          超 3400 只个股下跌，行情分化
+        </div>
+      </div>
+      <div class="ctx-card">
+        <div class="ctx-title">宏观事件 · 政策动态</div>
+        <div class="ctx-body">
+          4 月 LPR <span class="num">连续第 11 月</span>持稳<br>
+          工信部研究 <span class="num">算电协同</span>政策标准<br>
+          首批超长特别国债 <span class="num">04/24</span> 发行
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 DISTRIBUTION -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <div class="sec-title">区间统计</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="dist-grid">
+
+      <!-- 涨跌分布 -->
+      <div class="dist-col">
+        <div class="dist-head">
+          <span>涨跌分布</span>
+          <span class="dist-head-en">Gain / Loss</span>
+        </div>
+        <div class="dist-top-3">
+          <div class="cell"><div class="n up">43</div><div class="l">上涨</div><div class="p up">6.2%</div></div>
+          <div class="cell"><div class="n flat">5</div><div class="l">平盘</div><div class="p flat">0.7%</div></div>
+          <div class="cell"><div class="n down">642</div><div class="l">下跌</div><div class="p down">93.0%</div></div>
+        </div>
+        <div class="bar-row"><span class="tick">>5%</span><div class="bar-track"><div class="bar-fill bar-up-5" style="width:0.7%"></div></div><span class="num">2</span></div>
+        <div class="bar-row"><span class="tick">3~5%</span><div class="bar-track"><div class="bar-fill bar-up-3" style="width:2.0%"></div></div><span class="num">6</span></div>
+        <div class="bar-row"><span class="tick">1~3%</span><div class="bar-track"><div class="bar-fill bar-up-1" style="width:2.6%"></div></div><span class="num">8</span></div>
+        <div class="bar-row"><span class="tick">0~1%</span><div class="bar-track"><div class="bar-fill bar-up-0" style="width:8.9%"></div></div><span class="num">27</span></div>
+        <div class="bar-row"><span class="tick">-1~0%</span><div class="bar-track"><div class="bar-fill bar-down-0" style="width:79.3%"></div></div><span class="num">242</span></div>
+        <div class="bar-row"><span class="tick">-3~-1%</span><div class="bar-track"><div class="bar-fill bar-down-1" style="width:100.0%"></div></div><span class="num">305</span></div>
+        <div class="bar-row"><span class="tick">-5~-3%</span><div class="bar-track"><div class="bar-fill bar-down-3" style="width:22.0%"></div></div><span class="num">67</span></div>
+        <div class="bar-row"><span class="tick"><-5%</span><div class="bar-track"><div class="bar-fill bar-down-5" style="width:9.2%"></div></div><span class="num">28</span></div>
+      </div>
+
+      <!-- 价格分布 -->
+      <div class="dist-col">
+        <div class="dist-head">
+          <span>价格分布</span>
+          <span class="dist-head-en">Price</span>
+        </div>
+        <div class="dist-top-single">
+          <div class="n">690</div>
+          <div class="l">存续转债（只）</div>
+          <div class="chg down">&#9660; &minus;1（红墙摘牌）</div>
+        </div>
+        <div class="bar-row"><span class="tick"><100</span><div class="bar-track"><div class="bar-fill bar-price-0" style="width:2.1%"></div></div><span class="num">6</span></div>
+        <div class="bar-row"><span class="tick">100-110</span><div class="bar-track"><div class="bar-fill bar-price-1" style="width:6.2%"></div></div><span class="num">18</span></div>
+        <div class="bar-row"><span class="tick">110-120</span><div class="bar-track"><div class="bar-fill bar-price-2" style="width:14.5%"></div></div><span class="num">42</span></div>
+        <div class="bar-row"><span class="tick">120-130</span><div class="bar-track"><div class="bar-fill bar-price-3" style="width:64.1%"></div></div><span class="num">186</span></div>
+        <div class="bar-row"><span class="tick">130-150</span><div class="bar-track"><div class="bar-fill bar-price-4" style="width:100.0%"></div></div><span class="num">290</span></div>
+        <div class="bar-row"><span class="tick">>150</span><div class="bar-track"><div class="bar-fill bar-price-5" style="width:51.0%"></div></div><span class="num">148</span></div>
+        <div style="margin-top:8px;font-size:10px;color:var(--muted);font-family:'JetBrains Mono',monospace;text-align:right;">单位：元</div>
+      </div>
+
+      <!-- 溢价率分布 -->
+      <div class="dist-col">
+        <div class="dist-head">
+          <span>溢价率分布</span>
+          <span class="dist-head-en">Premium</span>
+        </div>
+        <div class="dist-top-single">
+          <div class="n">38.0<span style="font-size:20px;">%</span></div>
+          <div class="l">溢价率中位数</div>
+          <div class="chg down">&#9660; &minus;0.11 pct</div>
+        </div>
+        <div class="bar-row"><span class="tick">负溢价</span><div class="bar-track"><div class="bar-fill bar-prem-neg" style="width:13.4%"></div></div><span class="num">13</span></div>
+        <div class="bar-row"><span class="tick">0-10%</span><div class="bar-track"><div class="bar-fill bar-prem-0" style="width:21.6%"></div></div><span class="num">21</span></div>
+        <div class="bar-row"><span class="tick">10-30%</span><div class="bar-track"><div class="bar-fill bar-prem-1" style="width:100.0%"></div></div><span class="num">97</span></div>
+        <div class="bar-row"><span class="tick">30-50%</span><div class="bar-track"><div class="bar-fill bar-prem-3" style="width:88.7%"></div></div><span class="num">86</span></div>
+        <div class="bar-row"><span class="tick">50-100%</span><div class="bar-track"><div class="bar-fill bar-prem-5" style="width:91.8%"></div></div><span class="num">89</span></div>
+        <div class="bar-row"><span class="tick">>100%</span><div class="bar-track"><div class="bar-fill bar-prem-10" style="width:30.9%"></div></div><span class="num">30</span></div>
+        <div style="margin-top:8px;font-size:10px;color:var(--muted);font-family:'JetBrains Mono',monospace;text-align:right;">加权均值 36.8%</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 03 SECTOR PERFORMANCE -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <div class="sec-title">行业表现</div>
+      <div class="sec-sub">正股行业驱动</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="sector-note">
+      <strong>说明</strong>&nbsp;&nbsp;行业涨跌幅为各板块正股按转债持仓加权平均，反映行业景气度对转债估值的影响
+    </div>
+
+    <div class="sector-wrap">
+      <div class="sector-col">
+        <div class="sector-col-head up">领涨行业 <span>Top Gainers</span></div>
+        <div class="sector-grid">
+
+          <div class="sector-chip up">
+            <div class="sector-chip-name">煤炭</div>
+            <div class="sector-chip-pct">+2.80%</div>
+          </div>
+          <div class="sector-chip up">
+            <div class="sector-chip-name">银行</div>
+            <div class="sector-chip-pct">+-0.02%</div>
+          </div>
+          <div class="sector-chip up">
+            <div class="sector-chip-name">公用事业</div>
+            <div class="sector-chip-pct">+-0.24%</div>
+          </div>
+          <div class="sector-chip up">
+            <div class="sector-chip-name">商贸零售</div>
+            <div class="sector-chip-pct">+-0.59%</div>
+          </div>
+          <div class="sector-chip up">
+            <div class="sector-chip-name">医药生物</div>
+            <div class="sector-chip-pct">+-0.69%</div>
+          </div>
+          <div class="sector-chip up">
+            <div class="sector-chip-name">非银金融</div>
+            <div class="sector-chip-pct">+-0.76%</div>
+          </div>
+        </div>
+      </div>
+      <div class="sector-col">
+        <div class="sector-col-head down">领跌行业 <span>Top Losers</span></div>
+        <div class="sector-grid">
+
+          <div class="sector-chip down">
+            <div class="sector-chip-name">社会服务</div>
+            <div class="sector-chip-pct">-4.86%</div>
+          </div>
+          <div class="sector-chip down">
+            <div class="sector-chip-name">通信</div>
+            <div class="sector-chip-pct">-3.14%</div>
+          </div>
+          <div class="sector-chip down">
+            <div class="sector-chip-name">有色金属</div>
+            <div class="sector-chip-pct">-2.93%</div>
+          </div>
+          <div class="sector-chip down">
+            <div class="sector-chip-name">汽车</div>
+            <div class="sector-chip-pct">-2.67%</div>
+          </div>
+          <div class="sector-chip down">
+            <div class="sector-chip-name">纺织服饰</div>
+            <div class="sector-chip-pct">-2.31%</div>
+          </div>
+          <div class="sector-chip down">
+            <div class="sector-chip-name">环保</div>
+            <div class="sector-chip-pct">-2.29%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 RANKINGS -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <div class="sec-title">排行榜</div>
+      <div class="sec-sub">涨幅 / 跌幅 / 成交额 TOP 5</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="rank-wrap">
+
+      <!-- 涨幅榜 -->
+      <div class="rank-col">
+        <div class="rank-head up">涨幅榜 <span>Top Gainers</span></div>
+        <div class="rank-row">
+          <div class="rank-idx">1</div>
+          <div>
+            <div class="rank-name">新港转债</div>
+            <div class="rank-code">111013  &nbsp;&middot;&nbsp; ¥165.83</div>
+          </div>
+          <div class="rank-pct up">+11.43%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">2</div>
+          <div>
+            <div class="rank-name">新港转债</div>
+            <div class="rank-code">111013  &nbsp;&middot;&nbsp; ¥165.23</div>
+          </div>
+          <div class="rank-pct up">+11.02%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">3</div>
+          <div>
+            <div class="rank-name">美诺转债</div>
+            <div class="rank-code">113618  &nbsp;&middot;&nbsp; ¥196.98</div>
+          </div>
+          <div class="rank-pct up">+4.47%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">4</div>
+          <div>
+            <div class="rank-name">美诺转债</div>
+            <div class="rank-code">113618  &nbsp;&middot;&nbsp; ¥196.92</div>
+          </div>
+          <div class="rank-pct up">+4.43%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">5</div>
+          <div>
+            <div class="rank-name">博瑞转债</div>
+            <div class="rank-code">118004  &nbsp;&middot;&nbsp; ¥176.68</div>
+          </div>
+          <div class="rank-pct up">+4.17%</div>
+        </div>
+      </div>
+
+      <!-- 跌幅榜 -->
+      <div class="rank-col">
+        <div class="rank-head down">跌幅榜 <span>Top Losers</span></div>
+        <div class="rank-row">
+          <div class="rank-idx">1</div>
+          <div>
+            <div class="rank-name">龙大转债</div>
+            <div class="rank-code">128119  &nbsp;&middot;&nbsp; ¥85.79</div>
+          </div>
+          <div class="rank-pct down">-14.62%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">2</div>
+          <div>
+            <div class="rank-name">龙大转债</div>
+            <div class="rank-code">128119  &nbsp;&middot;&nbsp; ¥85.83</div>
+          </div>
+          <div class="rank-pct down">-14.58%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">3</div>
+          <div>
+            <div class="rank-name">恒帅转债</div>
+            <div class="rank-code">123256  &nbsp;&middot;&nbsp; ¥198.88</div>
+          </div>
+          <div class="rank-pct down">-11.51%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">4</div>
+          <div>
+            <div class="rank-name">恒帅转债</div>
+            <div class="rank-code">123256  &nbsp;&middot;&nbsp; ¥199.00</div>
+          </div>
+          <div class="rank-pct down">-11.46%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">5</div>
+          <div>
+            <div class="rank-name">东时转债</div>
+            <div class="rank-code">113575  &nbsp;&middot;&nbsp; ¥81.44</div>
+          </div>
+          <div class="rank-pct down">-10.06%</div>
+        </div>
+      </div>
+
+      <!-- 成交额榜 -->
+      <div class="rank-col">
+        <div class="rank-head turnover">成交额榜 <span>Turnover</span></div>
+        <div class="rank-row">
+          <div class="rank-idx">1</div>
+          <div>
+            <div class="rank-name">美诺转债</div>
+            <div class="rank-code">113618  &nbsp;&middot;&nbsp; 118.95亿</div>
+          </div>
+          <div class="rank-pct up">+4.43%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">2</div>
+          <div>
+            <div class="rank-name">美诺转债</div>
+            <div class="rank-code">113618  &nbsp;&middot;&nbsp; 118.18亿</div>
+          </div>
+          <div class="rank-pct up">+4.47%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">3</div>
+          <div>
+            <div class="rank-name">新港转债</div>
+            <div class="rank-code">111013  &nbsp;&middot;&nbsp; 54.92亿</div>
+          </div>
+          <div class="rank-pct up">+11.02%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">4</div>
+          <div>
+            <div class="rank-name">新港转债</div>
+            <div class="rank-code">111013  &nbsp;&middot;&nbsp; 54.55亿</div>
+          </div>
+          <div class="rank-pct up">+11.43%</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-idx">5</div>
+          <div>
+            <div class="rank-name">塞力转债</div>
+            <div class="rank-code">113601  &nbsp;&middot;&nbsp; 33.87亿</div>
+          </div>
+          <div class="rank-pct down">-0.68%</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 05 CLAUSE ANNOUNCEMENTS -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div class="sec-title">条款公告</div>
+      <div class="sec-sub">强赎 / 下修 / 不赎回 / 不下修</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="clause-note">
+      <strong>汇总</strong>&nbsp;&nbsp;共 8 条关键公告，1 条强赎（含 1 条触发）、1 条下修（含 1 条预计）、3 条不强赎、3 条不下修
+    </div>
+
+    <div class="clause-quad">
+
+      <div class="quad-card">
+        <div class="quad-head redeem">强赎公告</div>
+        <div class="quad-body">
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">万顺转2</span><span class="quad-item-code">123085</span></div>
+            <div class="quad-item-title">提前赎回公告，4/20触发，<strong>5/13</strong>停止交易</div>
+          </div>
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">博瑞转债</span><span class="quad-item-code">118004</span></div>
+            <div class="quad-item-title">预计满足赎回条件，关注强赎触发</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quad-card">
+        <div class="quad-head downward">下修公告</div>
+        <div class="quad-body">
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">华海转债</span><span class="quad-item-code">110076</span></div>
+            <div class="quad-item-title">提议下修转股价，股东大会审议中</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quad-card">
+        <div class="quad-head no-redeem">不强赎公告</div>
+        <div class="quad-body">
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">杭银转债</span><span class="quad-item-code">110079</span></div>
+            <div class="quad-item-title">截至 6/29 不强赎，6/30 重新计算</div>
+          </div>
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">银轮转债</span><span class="quad-item-code">127037</span></div>
+            <div class="quad-item-title">截至 4/30 不强赎，5/1 重新计算</div>
+          </div>
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">天路转债</span><span class="quad-item-code">110060</span></div>
+            <div class="quad-item-title">截至 7/31 不强赎，8/1 重新计算</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quad-card">
+        <div class="quad-head no-downward">不下修公告</div>
+        <div class="quad-body">
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">永22转债</span><span class="quad-item-code">113653</span></div>
+            <div class="quad-item-title">不下修，4/21最后转股日</div>
+          </div>
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">灵康转债</span><span class="quad-item-code">113610</span></div>
+            <div class="quad-item-title">不下修，4/16重新计算</div>
+          </div>
+          <div class="quad-item">
+            <div class="quad-item-head"><span class="quad-item-name">嘉益转债</span><span class="quad-item-code">123250</span></div>
+            <div class="quad-item-title">不下修，10/16重新计算</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 06 PRIMARY MARKET -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <div class="sec-title">一级市场</div>
+      <div class="sec-sub">申购 / 上市 / 退市</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="pri-grid">
+      <div class="pri-block">
+        <div class="pri-block-head">
+          <span class="pri-block-title">新券申购</span>
+          <span class="pri-block-count">1 只待发</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">齐盛转债</span>
+            <span class="pri-item-code">113711</span>
+          </span>
+          <span class="pri-item-meta">待发规模 <span style="color:var(--gold);font-weight:600;">4.20</span> 亿</span>
+        </div>
+      </div>
+      <div class="pri-block">
+        <div class="pri-block-head">
+          <span class="pri-block-title">新券上市</span>
+          <span class="pri-block-count">1 只</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">宏鑫转债</span>
+            <span class="pri-item-code">118030</span>
+          </span>
+          <span class="pri-item-meta amt">规模 3.90 亿</span>
+        </div>
+      </div>
+      <div class="pri-block">
+        <div class="pri-block-head">
+          <span class="pri-block-title">退市转债</span>
+          <span class="pri-block-count">1 只</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">红墙转债</span>
+            <span class="pri-item-code">127094</span>
+          </span>
+          <span class="pri-item-meta amt">已摘牌</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">亿纬转债</span>
+            <span class="pri-item-code">123254</span>
+          </span>
+          <span class="pri-item-meta amt" style="color:var(--up)">04/21 停止交易</span>
+        </div>
+      </div>
+      <div class="pri-block">
+        <div class="pri-block-head">
+          <span class="pri-block-title">即将到期</span>
+          <span class="pri-block-count">2 只</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">杭银转债</span>
+            <span class="pri-item-code">110079</span>
+          </span>
+          <span class="pri-item-meta">04/30 到期</span>
+        </div>
+        <div class="pri-item">
+          <span>
+            <span class="pri-item-name">塞力转债</span>
+            <span class="pri-item-code">113601</span>
+          </span>
+          <span class="pri-item-meta">05/07 到期</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 07 MARKET VIEW -->
+  <div class="section">
+    <div class="sec-head">
+      <div class="sec-num">07</div>
+      <div class="sec-title">每日研判</div>
+      <div class="sec-sub">qeubee 固收研究团队</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="view-box">
+      <div class="view-title">qeubee 每日研判 · 分析师观点</div>
+      <div class="view-text">
+        <p>今日中证转债指数收跌 <strong style="color:var(--down)">0.36%</strong> 至 514.44，等权视角看 93% 以上个券收跌，情绪面偏冷。新港转债 (+11.43%) 表现强势，与正股涨停联动；而龙大转债 (-14.62%)、恒帅转债 (-11.51%) 延续弱势，部分低价券持续跌破面值，信用风险溢价走阔。</p>
+        <p>今日权益市场探底回升，沪指、创业板指双双收红，但超 3400 只个股下跌，结构性行情明显。液冷服务器 / AI 算力板块集体走弱，英维克一字跌停；绿电、商业航天板块走强。</p>
+        <p>条款方面，万顺转2公告强赎（5/13停止交易），亿纬转债今日停止交易；华海转债提议下修。杭银、银轮、天路公告不强赎。短期关注资金面变化及正股行业轮动对转债估值的影响。</p>
+      </div>
+      <div class="view-meta">
+        &mdash; 声明：本栏目观点仅供研究参考，不构成投资建议 &mdash;
+      </div>
+    </div>
+  </div>
+
+  <!-- 08 TOMORROW -->
+  <div class="section" style="border-bottom:none;">
+    <div class="sec-head">
+      <div class="sec-num">08</div>
+      <div class="sec-title">明日关注</div>
+      <div class="sec-sub">2026.04.22 · 周三</div>
+      <div class="sec-divider"></div>
+    </div>
+
+    <div class="tmr-wrap">
+      <div class="tmr-row">
+        <div class="tmr-time">2026/04/22</div>
+        <div class="tmr-content">
+          <span class="tag tag-issue">新券</span>齐盛转债申购，规模 4.20 亿
+        </div>
+      </div>
+      <div class="tmr-row">
+        <div class="tmr-time">2026/04/22</div>
+        <div class="tmr-content">
+          <span class="tag tag-last">最后</span>汇成转债最后交易日，注意转股风险
+        </div>
+      </div>
+      <div class="tmr-row">
+        <div class="tmr-time">2026/04/22</div>
+        <div class="tmr-content">
+          <span class="tag tag-issue">新券</span>宏鑫转债上市，规模 3.90 亿
+        </div>
+      </div>
+      <div class="tmr-row">
+        <div class="tmr-time">2026/04/23</div>
+        <div class="tmr-content">
+          <span class="tag tag-last">最后</span>金宏转债最后交易日
+        </div>
+      </div>
+      <div class="tmr-row">
+        <div class="tmr-time">2026/04/23</div>
+        <div class="tmr-content">
+          <span class="tag">宏观</span>美国 4 月 PMI 数据发布
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <img src="QBlogo2.png" class="footer-logo" alt="QB">
+          <div class="footer-title">qeubee</div>
+        </div>
+        <div class="footer-sub">
+          关注 qeubee · 每日 15:30 推送<br>
+          扫码加入机构交流群 · 获取行情统计推送 · 条款博弈预警
+        </div>
+      </div>
+      <div>
+        <div class="qr-box">
+          <div class="qr-pattern"></div>
+        </div>
+        <div class="qr-label">扫码体验</div>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <strong>数据说明</strong>&nbsp;&nbsp;本报告数据来源于 qeubee 数据终端。行情数据均为交易所/行情商提供的真实数据，公告数据来自上交所、深交所及发行人公告。行情与公告可能存在延迟或遗漏，请以官方信息为准。
+    </div>
+    <div class="footer-bottom">
+      <span>qeubee &middot; convertible bond daily</span>
+      <span>数据来源：QB数据终端</span>
+    </div>
+  </div>
+
+</div><!-- /report -->
+
+</body>
+</html>

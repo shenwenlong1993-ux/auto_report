@@ -1,0 +1,2791 @@
+{
+  "report_date": "2026-04-21",
+  "market_overview": {
+    "zhongzheng_index": {
+      "name": "中证转债",
+      "value": 514.44,
+      "change": -1.84,
+      "change_pct": -0.36
+    },
+    "price_median": {
+      "value": 134.49,
+      "change": -1.31,
+      "change_pct": -0.97
+    },
+    "premium_median": {
+      "value": 37.97,
+      "change": -0.11,
+      "change_pct": -0.3
+    },
+    "turnover": {
+      "value": 134888451258.69,
+      "change": 56281157075.88,
+      "change_pct": 71.6
+    },
+    "trade_date": "2026-04-02"
+  },
+  "change_distribution": {
+    "distribution": [
+      {
+        "range": ">5%",
+        "count": 2
+      },
+      {
+        "range": "3%~5%",
+        "count": 6
+      },
+      {
+        "range": "1%~3%",
+        "count": 8
+      },
+      {
+        "range": "0%~1%",
+        "count": 27
+      },
+      {
+        "range": "平盘(0%)",
+        "count": 5
+      },
+      {
+        "range": "-1%~0%",
+        "count": 242
+      },
+      {
+        "range": "-3%~-1%",
+        "count": 305
+      },
+      {
+        "range": "-5%~-3%",
+        "count": 67
+      },
+      {
+        "range": "<-5%",
+        "count": 28
+      }
+    ],
+    "summary": {
+      "up_count": 43,
+      "up_ratio": 6.23,
+      "flat_count": 5,
+      "flat_ratio": 0.72,
+      "down_count": 642,
+      "down_ratio": 93.04
+    }
+  },
+  "price_distribution": {
+    "distribution": [
+      {
+        "range": ">150元",
+        "count": 148
+      },
+      {
+        "range": "130-150元",
+        "count": 290
+      },
+      {
+        "range": "120-130元",
+        "count": 186
+      },
+      {
+        "range": "110-120元",
+        "count": 42
+      },
+      {
+        "range": "100-110元",
+        "count": 18
+      },
+      {
+        "range": "<100元",
+        "count": 6
+      }
+    ],
+    "total_bonds": 690
+  },
+  "top_gainers": [
+    {
+      "sec_code": "111013",
+      "sec_shrt_nm": "新港转债",
+      "clo_prc": 165.826,
+      "change_pct": 11.43
+    },
+    {
+      "sec_code": "111013",
+      "sec_shrt_nm": "新港转债",
+      "clo_prc": 165.229,
+      "change_pct": 11.02
+    },
+    {
+      "sec_code": "113618",
+      "sec_shrt_nm": "美诺转债",
+      "clo_prc": 196.979,
+      "change_pct": 4.47
+    },
+    {
+      "sec_code": "113618",
+      "sec_shrt_nm": "美诺转债",
+      "clo_prc": 196.918,
+      "change_pct": 4.43
+    },
+    {
+      "sec_code": "118004",
+      "sec_shrt_nm": "博瑞转债",
+      "clo_prc": 176.681,
+      "change_pct": 4.17
+    }
+  ],
+  "top_losers": [
+    {
+      "sec_code": "128119",
+      "sec_shrt_nm": "龙大转债",
+      "clo_prc": 85.79,
+      "change_pct": -14.62
+    },
+    {
+      "sec_code": "128119",
+      "sec_shrt_nm": "龙大转债",
+      "clo_prc": 85.828,
+      "change_pct": -14.58
+    },
+    {
+      "sec_code": "123256",
+      "sec_shrt_nm": "恒帅转债",
+      "clo_prc": 198.881,
+      "change_pct": -11.51
+    },
+    {
+      "sec_code": "123256",
+      "sec_shrt_nm": "恒帅转债",
+      "clo_prc": 199.002,
+      "change_pct": -11.46
+    },
+    {
+      "sec_code": "113575",
+      "sec_shrt_nm": "东时转债",
+      "clo_prc": 81.438,
+      "change_pct": -10.06
+    }
+  ],
+  "turnover_rank": [
+    {
+      "sec_code": "113618",
+      "sec_shrt_nm": "美诺转债",
+      "turnover_yi": 118.95411961,
+      "change_pct": 4.43
+    },
+    {
+      "sec_code": "113618",
+      "sec_shrt_nm": "美诺转债",
+      "turnover_yi": 118.17542638,
+      "change_pct": 4.47
+    },
+    {
+      "sec_code": "111013",
+      "sec_shrt_nm": "新港转债",
+      "turnover_yi": 54.9180403,
+      "change_pct": 11.02
+    },
+    {
+      "sec_code": "111013",
+      "sec_shrt_nm": "新港转债",
+      "turnover_yi": 54.54732957,
+      "change_pct": 11.43
+    },
+    {
+      "sec_code": "113601",
+      "sec_shrt_nm": "塞力转债",
+      "turnover_yi": 33.87154794,
+      "change_pct": -0.68
+    }
+  ],
+  "turnover_rate_rank": [
+    {
+      "sec_code": "113589",
+      "sec_shrt_nm": "天创转债",
+      "clo_prc": 220.808,
+      "turnover_rt": 2578.9018
+    },
+    {
+      "sec_code": "118038",
+      "sec_shrt_nm": "金宏转债",
+      "clo_prc": 171.311,
+      "turnover_rt": 1541.3135
+    },
+    {
+      "sec_code": "113618",
+      "sec_shrt_nm": "美诺转债",
+      "clo_prc": 246.112,
+      "turnover_rt": 818.1621
+    },
+    {
+      "sec_code": "118006",
+      "sec_shrt_nm": "阿拉转债",
+      "clo_prc": 140.395,
+      "turnover_rt": 684.5907
+    },
+    {
+      "sec_code": "111013",
+      "sec_shrt_nm": "新港转债",
+      "clo_prc": 160.102,
+      "turnover_rt": 427.1194
+    }
+  ],
+  "premium_distribution": {
+    "distribution": [
+      {
+        "range": ">100%",
+        "count": 30
+      },
+      {
+        "range": "50-100%",
+        "count": 89
+      },
+      {
+        "range": "30-50%",
+        "count": 86
+      },
+      {
+        "range": "10-30%",
+        "count": 97
+      },
+      {
+        "range": "0-10%",
+        "count": 21
+      },
+      {
+        "range": "负溢价",
+        "count": 13
+      }
+    ]
+  },
+  "sector_performance": {
+    "top_gainers": [
+      {
+        "sector_id": "0302",
+        "sector_nm": "煤炭",
+        "change_pct": 2.8
+      },
+      {
+        "sector_id": "0318",
+        "sector_nm": "银行",
+        "change_pct": -0.02
+      },
+      {
+        "sector_id": "0313",
+        "sector_nm": "公用事业",
+        "change_pct": -0.24
+      },
+      {
+        "sector_id": "0316",
+        "sector_nm": "商贸零售",
+        "change_pct": -0.59
+      },
+      {
+        "sector_id": "0312",
+        "sector_nm": "医药生物",
+        "change_pct": -0.69
+      },
+      {
+        "sector_id": "0319",
+        "sector_nm": "非银金融",
+        "change_pct": -0.76
+      }
+    ],
+    "top_losers": [
+      {
+        "sector_id": "0317",
+        "sector_nm": "社会服务",
+        "change_pct": -4.86
+      },
+      {
+        "sector_id": "0328",
+        "sector_nm": "通信",
+        "change_pct": -3.14
+      },
+      {
+        "sector_id": "0305",
+        "sector_nm": "有色金属",
+        "change_pct": -2.93
+      },
+      {
+        "sector_id": "0307",
+        "sector_nm": "汽车",
+        "change_pct": -2.67
+      },
+      {
+        "sector_id": "0310",
+        "sector_nm": "纺织服饰",
+        "change_pct": -2.31
+      },
+      {
+        "sector_id": "0331",
+        "sector_nm": "环保",
+        "change_pct": -2.29
+      }
+    ]
+  },
+  "new_highs_lows": {
+    "high_30d": [
+      {
+        "sec_code": "111013",
+        "sec_shrt_nm": "新港转债",
+        "clo_prc": 165.229,
+        "cnv_prem": 0.1504
+      }
+    ],
+    "low_30d": [
+      {
+        "sec_code": "128119",
+        "sec_shrt_nm": "龙大转债",
+        "clo_prc": 85.828,
+        "cnv_prem": 16.4788
+      },
+      {
+        "sec_code": "118027",
+        "sec_shrt_nm": "宏图转债",
+        "clo_prc": 98.102,
+        "cnv_prem": 19.5503
+      },
+      {
+        "sec_code": "110073",
+        "sec_shrt_nm": "国投转债",
+        "clo_prc": 107.135,
+        "cnv_prem": 48.9584
+      }
+    ],
+    "dbl_low_top3": [
+      {
+        "sec_code": "110081",
+        "sec_shrt_nm": "闻泰转债",
+        "clo_prc": 93.106,
+        "cnv_prem": 4.3886,
+        "dbl_low_val": 97.4946
+      },
+      {
+        "sec_code": "118027",
+        "sec_shrt_nm": "宏图转债",
+        "clo_prc": 92.621,
+        "cnv_prem": 19.5503,
+        "dbl_low_val": 112.1713
+      },
+      {
+        "sec_code": "128108",
+        "sec_shrt_nm": "蓝帆转债",
+        "clo_prc": 107.999,
+        "cnv_prem": 16.4982,
+        "dbl_low_val": 124.4972
+      }
+    ]
+  },
+  "intraday_chart": [
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:31",
+      "opn_prc": 516.29,
+      "high_prc": 516.53,
+      "low_prc": 515.69,
+      "clo_prc": 515.73,
+      "acum_turnover": 1151629219.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:32",
+      "opn_prc": 515.73,
+      "high_prc": 515.75,
+      "low_prc": 515.52,
+      "clo_prc": 515.56,
+      "acum_turnover": 2401286920.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:33",
+      "opn_prc": 515.54,
+      "high_prc": 515.55,
+      "low_prc": 515.31,
+      "clo_prc": 515.34,
+      "acum_turnover": 3416536526.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:34",
+      "opn_prc": 515.29,
+      "high_prc": 515.29,
+      "low_prc": 514.83,
+      "clo_prc": 514.83,
+      "acum_turnover": 4397093375.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:35",
+      "opn_prc": 514.86,
+      "high_prc": 514.99,
+      "low_prc": 514.51,
+      "clo_prc": 514.55,
+      "acum_turnover": 5421986227.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:36",
+      "opn_prc": 514.48,
+      "high_prc": 514.48,
+      "low_prc": 514.22,
+      "clo_prc": 514.23,
+      "acum_turnover": 6367868257.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:37",
+      "opn_prc": 514.32,
+      "high_prc": 514.37,
+      "low_prc": 514.06,
+      "clo_prc": 514.06,
+      "acum_turnover": 7127246533.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:38",
+      "opn_prc": 514.13,
+      "high_prc": 514.13,
+      "low_prc": 513.58,
+      "clo_prc": 513.66,
+      "acum_turnover": 7937418266.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:39",
+      "opn_prc": 513.62,
+      "high_prc": 513.64,
+      "low_prc": 513.46,
+      "clo_prc": 513.46,
+      "acum_turnover": 8620760260.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:40",
+      "opn_prc": 513.51,
+      "high_prc": 513.51,
+      "low_prc": 513.01,
+      "clo_prc": 513.01,
+      "acum_turnover": 9335061449.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:41",
+      "opn_prc": 513.14,
+      "high_prc": 513.2,
+      "low_prc": 512.8,
+      "clo_prc": 512.8,
+      "acum_turnover": 10020411655.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:42",
+      "opn_prc": 512.74,
+      "high_prc": 512.91,
+      "low_prc": 512.5,
+      "clo_prc": 512.91,
+      "acum_turnover": 10736338374.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:43",
+      "opn_prc": 512.96,
+      "high_prc": 513.37,
+      "low_prc": 512.93,
+      "clo_prc": 513.37,
+      "acum_turnover": 11327049708.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:44",
+      "opn_prc": 513.23,
+      "high_prc": 513.43,
+      "low_prc": 513.11,
+      "clo_prc": 513.39,
+      "acum_turnover": 11881427690.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:45",
+      "opn_prc": 513.46,
+      "high_prc": 513.83,
+      "low_prc": 513.46,
+      "clo_prc": 513.83,
+      "acum_turnover": 12458167537.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:46",
+      "opn_prc": 513.81,
+      "high_prc": 513.81,
+      "low_prc": 513.38,
+      "clo_prc": 513.41,
+      "acum_turnover": 13071358482.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:46",
+      "opn_prc": 513.81,
+      "high_prc": 513.81,
+      "low_prc": 513.38,
+      "clo_prc": 513.38,
+      "acum_turnover": 13048919284.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:47",
+      "opn_prc": 513.44,
+      "high_prc": 513.44,
+      "low_prc": 513.09,
+      "clo_prc": 513.1,
+      "acum_turnover": 13575217233.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:48",
+      "opn_prc": 513.1,
+      "high_prc": 513.36,
+      "low_prc": 512.94,
+      "clo_prc": 512.94,
+      "acum_turnover": 14105469620.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:49",
+      "opn_prc": 512.89,
+      "high_prc": 513.38,
+      "low_prc": 512.85,
+      "clo_prc": 513.38,
+      "acum_turnover": 14638073033.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:50",
+      "opn_prc": 513.4,
+      "high_prc": 513.6,
+      "low_prc": 513.17,
+      "clo_prc": 513.6,
+      "acum_turnover": 15076831833.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:51",
+      "opn_prc": 513.64,
+      "high_prc": 513.7,
+      "low_prc": 513.48,
+      "clo_prc": 513.5,
+      "acum_turnover": 15586759268.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:52",
+      "opn_prc": 513.47,
+      "high_prc": 513.47,
+      "low_prc": 513.26,
+      "clo_prc": 513.42,
+      "acum_turnover": 15995500512.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:53",
+      "opn_prc": 513.44,
+      "high_prc": 513.58,
+      "low_prc": 513.22,
+      "clo_prc": 513.22,
+      "acum_turnover": 16395205692.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:54",
+      "opn_prc": 513.23,
+      "high_prc": 513.33,
+      "low_prc": 513.01,
+      "clo_prc": 513.01,
+      "acum_turnover": 16748120490.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:55",
+      "opn_prc": 513.0,
+      "high_prc": 513.3,
+      "low_prc": 513.0,
+      "clo_prc": 513.3,
+      "acum_turnover": 17118541688.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:56",
+      "opn_prc": 513.44,
+      "high_prc": 513.65,
+      "low_prc": 513.44,
+      "clo_prc": 513.64,
+      "acum_turnover": 17541596143.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:57",
+      "opn_prc": 513.64,
+      "high_prc": 513.88,
+      "low_prc": 513.63,
+      "clo_prc": 513.81,
+      "acum_turnover": 17930463349.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:58",
+      "opn_prc": 513.9,
+      "high_prc": 514.1,
+      "low_prc": 513.85,
+      "clo_prc": 514.1,
+      "acum_turnover": 18353296439.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "09:59",
+      "opn_prc": 514.07,
+      "high_prc": 514.07,
+      "low_prc": 513.78,
+      "clo_prc": 513.78,
+      "acum_turnover": 18731330687.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:00",
+      "opn_prc": 513.79,
+      "high_prc": 513.84,
+      "low_prc": 513.69,
+      "clo_prc": 513.7,
+      "acum_turnover": 19166305427.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:01",
+      "opn_prc": 513.71,
+      "high_prc": 513.71,
+      "low_prc": 513.56,
+      "clo_prc": 513.57,
+      "acum_turnover": 19607182223.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:02",
+      "opn_prc": 513.6,
+      "high_prc": 513.66,
+      "low_prc": 513.52,
+      "clo_prc": 513.54,
+      "acum_turnover": 19946493435.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:03",
+      "opn_prc": 513.55,
+      "high_prc": 513.65,
+      "low_prc": 513.53,
+      "clo_prc": 513.63,
+      "acum_turnover": 20310460693.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:04",
+      "opn_prc": 513.63,
+      "high_prc": 513.71,
+      "low_prc": 513.57,
+      "clo_prc": 513.65,
+      "acum_turnover": 20651571834.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:05",
+      "opn_prc": 513.67,
+      "high_prc": 513.67,
+      "low_prc": 513.55,
+      "clo_prc": 513.55,
+      "acum_turnover": 20917332499.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:06",
+      "opn_prc": 513.55,
+      "high_prc": 513.74,
+      "low_prc": 513.55,
+      "clo_prc": 513.66,
+      "acum_turnover": 21200024285.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:07",
+      "opn_prc": 513.65,
+      "high_prc": 513.73,
+      "low_prc": 513.58,
+      "clo_prc": 513.65,
+      "acum_turnover": 21533840924.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:08",
+      "opn_prc": 513.55,
+      "high_prc": 513.92,
+      "low_prc": 513.52,
+      "clo_prc": 513.92,
+      "acum_turnover": 21882419794.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:09",
+      "opn_prc": 513.84,
+      "high_prc": 513.84,
+      "low_prc": 513.28,
+      "clo_prc": 513.28,
+      "acum_turnover": 22239565357.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:10",
+      "opn_prc": 513.26,
+      "high_prc": 513.26,
+      "low_prc": 513.17,
+      "clo_prc": 513.17,
+      "acum_turnover": 22569771643.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:11",
+      "opn_prc": 513.15,
+      "high_prc": 513.15,
+      "low_prc": 513.05,
+      "clo_prc": 513.05,
+      "acum_turnover": 22830485376.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:12",
+      "opn_prc": 513.01,
+      "high_prc": 513.03,
+      "low_prc": 512.95,
+      "clo_prc": 513.02,
+      "acum_turnover": 23186999006.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:13",
+      "opn_prc": 513.02,
+      "high_prc": 513.02,
+      "low_prc": 512.81,
+      "clo_prc": 512.85,
+      "acum_turnover": 23463051406.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:14",
+      "opn_prc": 512.87,
+      "high_prc": 513.06,
+      "low_prc": 512.84,
+      "clo_prc": 513.05,
+      "acum_turnover": 23767838890.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:15",
+      "opn_prc": 513.02,
+      "high_prc": 513.07,
+      "low_prc": 513.0,
+      "clo_prc": 513.0,
+      "acum_turnover": 24089397412.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:16",
+      "opn_prc": 512.97,
+      "high_prc": 512.97,
+      "low_prc": 512.86,
+      "clo_prc": 512.86,
+      "acum_turnover": 24426573025.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:17",
+      "opn_prc": 512.89,
+      "high_prc": 512.99,
+      "low_prc": 512.87,
+      "clo_prc": 512.92,
+      "acum_turnover": 24734600168.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:18",
+      "opn_prc": 512.86,
+      "high_prc": 512.97,
+      "low_prc": 512.83,
+      "clo_prc": 512.97,
+      "acum_turnover": 25026040275.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:19",
+      "opn_prc": 512.96,
+      "high_prc": 512.96,
+      "low_prc": 512.81,
+      "clo_prc": 512.82,
+      "acum_turnover": 25273265704.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:20",
+      "opn_prc": 512.83,
+      "high_prc": 513.0,
+      "low_prc": 512.83,
+      "clo_prc": 513.0,
+      "acum_turnover": 25579458815.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:21",
+      "opn_prc": 513.07,
+      "high_prc": 513.07,
+      "low_prc": 512.78,
+      "clo_prc": 512.78,
+      "acum_turnover": 25881837904.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:22",
+      "opn_prc": 512.73,
+      "high_prc": 512.73,
+      "low_prc": 512.44,
+      "clo_prc": 512.44,
+      "acum_turnover": 26296633698.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:23",
+      "opn_prc": 512.38,
+      "high_prc": 512.38,
+      "low_prc": 512.31,
+      "clo_prc": 512.33,
+      "acum_turnover": 26700129222.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:24",
+      "opn_prc": 512.28,
+      "high_prc": 512.59,
+      "low_prc": 512.28,
+      "clo_prc": 512.52,
+      "acum_turnover": 26987432290.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:25",
+      "opn_prc": 512.5,
+      "high_prc": 512.63,
+      "low_prc": 512.47,
+      "clo_prc": 512.56,
+      "acum_turnover": 27339962413.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:26",
+      "opn_prc": 512.55,
+      "high_prc": 512.63,
+      "low_prc": 512.54,
+      "clo_prc": 512.63,
+      "acum_turnover": 27597982952.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:27",
+      "opn_prc": 512.65,
+      "high_prc": 512.71,
+      "low_prc": 512.64,
+      "clo_prc": 512.71,
+      "acum_turnover": 27913656798.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:28",
+      "opn_prc": 512.72,
+      "high_prc": 512.72,
+      "low_prc": 512.66,
+      "clo_prc": 512.66,
+      "acum_turnover": 28122958582.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:29",
+      "opn_prc": 512.72,
+      "high_prc": 513.12,
+      "low_prc": 512.72,
+      "clo_prc": 513.1,
+      "acum_turnover": 28479612166.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:30",
+      "opn_prc": 513.13,
+      "high_prc": 513.13,
+      "low_prc": 512.98,
+      "clo_prc": 513.01,
+      "acum_turnover": 28739843610.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:31",
+      "opn_prc": 513.01,
+      "high_prc": 513.28,
+      "low_prc": 512.99,
+      "clo_prc": 513.28,
+      "acum_turnover": 29055714096.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:32",
+      "opn_prc": 513.3,
+      "high_prc": 513.54,
+      "low_prc": 513.3,
+      "clo_prc": 513.54,
+      "acum_turnover": 29380633923.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:33",
+      "opn_prc": 513.54,
+      "high_prc": 513.54,
+      "low_prc": 513.32,
+      "clo_prc": 513.32,
+      "acum_turnover": 29671992674.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:34",
+      "opn_prc": 513.31,
+      "high_prc": 513.31,
+      "low_prc": 513.24,
+      "clo_prc": 513.24,
+      "acum_turnover": 29949257901.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:35",
+      "opn_prc": 513.22,
+      "high_prc": 513.31,
+      "low_prc": 513.22,
+      "clo_prc": 513.23,
+      "acum_turnover": 30228299384.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:36",
+      "opn_prc": 513.14,
+      "high_prc": 513.22,
+      "low_prc": 513.08,
+      "clo_prc": 513.2,
+      "acum_turnover": 30525617032.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:37",
+      "opn_prc": 513.18,
+      "high_prc": 513.37,
+      "low_prc": 513.18,
+      "clo_prc": 513.37,
+      "acum_turnover": 30786113745.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:38",
+      "opn_prc": 513.37,
+      "high_prc": 513.46,
+      "low_prc": 513.34,
+      "clo_prc": 513.45,
+      "acum_turnover": 31050136116.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:39",
+      "opn_prc": 513.44,
+      "high_prc": 513.65,
+      "low_prc": 513.42,
+      "clo_prc": 513.65,
+      "acum_turnover": 31341721171.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:40",
+      "opn_prc": 513.73,
+      "high_prc": 514.0,
+      "low_prc": 513.72,
+      "clo_prc": 514.0,
+      "acum_turnover": 31604611518.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:41",
+      "opn_prc": 514.04,
+      "high_prc": 514.24,
+      "low_prc": 514.04,
+      "clo_prc": 514.24,
+      "acum_turnover": 31907886545.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:42",
+      "opn_prc": 514.23,
+      "high_prc": 514.28,
+      "low_prc": 514.21,
+      "clo_prc": 514.28,
+      "acum_turnover": 32152361066.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:43",
+      "opn_prc": 514.32,
+      "high_prc": 514.58,
+      "low_prc": 514.31,
+      "clo_prc": 514.58,
+      "acum_turnover": 32451984751.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:44",
+      "opn_prc": 514.59,
+      "high_prc": 514.62,
+      "low_prc": 514.16,
+      "clo_prc": 514.17,
+      "acum_turnover": 32748777966.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:45",
+      "opn_prc": 514.19,
+      "high_prc": 514.19,
+      "low_prc": 513.9,
+      "clo_prc": 513.98,
+      "acum_turnover": 33011956817.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:46",
+      "opn_prc": 513.99,
+      "high_prc": 514.13,
+      "low_prc": 513.99,
+      "clo_prc": 514.05,
+      "acum_turnover": 33239547898.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:47",
+      "opn_prc": 514.07,
+      "high_prc": 514.07,
+      "low_prc": 513.94,
+      "clo_prc": 513.96,
+      "acum_turnover": 33554751178.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:48",
+      "opn_prc": 513.95,
+      "high_prc": 514.25,
+      "low_prc": 513.95,
+      "clo_prc": 514.25,
+      "acum_turnover": 33857253940.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:49",
+      "opn_prc": 514.25,
+      "high_prc": 514.29,
+      "low_prc": 514.24,
+      "clo_prc": 514.25,
+      "acum_turnover": 34101662352.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:50",
+      "opn_prc": 514.25,
+      "high_prc": 514.27,
+      "low_prc": 514.19,
+      "clo_prc": 514.19,
+      "acum_turnover": 34339278125.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:51",
+      "opn_prc": 514.21,
+      "high_prc": 514.21,
+      "low_prc": 514.15,
+      "clo_prc": 514.18,
+      "acum_turnover": 34614346868.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:52",
+      "opn_prc": 514.16,
+      "high_prc": 514.17,
+      "low_prc": 514.12,
+      "clo_prc": 514.17,
+      "acum_turnover": 34851120718.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:53",
+      "opn_prc": 514.19,
+      "high_prc": 514.19,
+      "low_prc": 513.77,
+      "clo_prc": 513.77,
+      "acum_turnover": 35133826929.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:54",
+      "opn_prc": 513.74,
+      "high_prc": 513.98,
+      "low_prc": 513.74,
+      "clo_prc": 513.92,
+      "acum_turnover": 35404496174.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:55",
+      "opn_prc": 513.94,
+      "high_prc": 514.16,
+      "low_prc": 513.94,
+      "clo_prc": 514.12,
+      "acum_turnover": 35666100701.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:56",
+      "opn_prc": 514.1,
+      "high_prc": 514.17,
+      "low_prc": 514.05,
+      "clo_prc": 514.14,
+      "acum_turnover": 35898006373.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:57",
+      "opn_prc": 514.19,
+      "high_prc": 514.19,
+      "low_prc": 513.83,
+      "clo_prc": 513.83,
+      "acum_turnover": 36132199430.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:58",
+      "opn_prc": 513.83,
+      "high_prc": 513.95,
+      "low_prc": 513.83,
+      "clo_prc": 513.93,
+      "acum_turnover": 36289687875.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "10:59",
+      "opn_prc": 513.88,
+      "high_prc": 513.96,
+      "low_prc": 513.88,
+      "clo_prc": 513.9,
+      "acum_turnover": 36497643335.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:00",
+      "opn_prc": 513.91,
+      "high_prc": 514.0,
+      "low_prc": 513.85,
+      "clo_prc": 514.0,
+      "acum_turnover": 36665814493.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:01",
+      "opn_prc": 513.99,
+      "high_prc": 514.06,
+      "low_prc": 513.96,
+      "clo_prc": 514.01,
+      "acum_turnover": 36883790617.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:02",
+      "opn_prc": 513.99,
+      "high_prc": 514.14,
+      "low_prc": 513.99,
+      "clo_prc": 514.14,
+      "acum_turnover": 37079515357.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:03",
+      "opn_prc": 514.12,
+      "high_prc": 514.31,
+      "low_prc": 514.12,
+      "clo_prc": 514.3,
+      "acum_turnover": 37332816637.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:04",
+      "opn_prc": 514.28,
+      "high_prc": 514.28,
+      "low_prc": 514.06,
+      "clo_prc": 514.13,
+      "acum_turnover": 37535557881.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:05",
+      "opn_prc": 514.09,
+      "high_prc": 514.25,
+      "low_prc": 514.09,
+      "clo_prc": 514.25,
+      "acum_turnover": 37689024534.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:06",
+      "opn_prc": 514.28,
+      "high_prc": 514.28,
+      "low_prc": 514.08,
+      "clo_prc": 514.09,
+      "acum_turnover": 37924572295.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:07",
+      "opn_prc": 514.08,
+      "high_prc": 514.1,
+      "low_prc": 514.03,
+      "clo_prc": 514.03,
+      "acum_turnover": 38091317606.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:08",
+      "opn_prc": 514.03,
+      "high_prc": 514.03,
+      "low_prc": 513.94,
+      "clo_prc": 513.95,
+      "acum_turnover": 38268602883.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:09",
+      "opn_prc": 513.88,
+      "high_prc": 514.11,
+      "low_prc": 513.88,
+      "clo_prc": 514.11,
+      "acum_turnover": 38487077410.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:10",
+      "opn_prc": 514.15,
+      "high_prc": 514.21,
+      "low_prc": 514.15,
+      "clo_prc": 514.21,
+      "acum_turnover": 38627672863.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:11",
+      "opn_prc": 514.14,
+      "high_prc": 514.19,
+      "low_prc": 514.12,
+      "clo_prc": 514.19,
+      "acum_turnover": 38822929282.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:12",
+      "opn_prc": 514.23,
+      "high_prc": 514.46,
+      "low_prc": 514.23,
+      "clo_prc": 514.46,
+      "acum_turnover": 39010280260.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:13",
+      "opn_prc": 514.5,
+      "high_prc": 514.51,
+      "low_prc": 514.45,
+      "clo_prc": 514.45,
+      "acum_turnover": 39229502825.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:14",
+      "opn_prc": 514.38,
+      "high_prc": 514.45,
+      "low_prc": 514.37,
+      "clo_prc": 514.44,
+      "acum_turnover": 39456476055.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:15",
+      "opn_prc": 514.41,
+      "high_prc": 514.61,
+      "low_prc": 514.41,
+      "clo_prc": 514.61,
+      "acum_turnover": 39644628989.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:16",
+      "opn_prc": 514.61,
+      "high_prc": 514.61,
+      "low_prc": 514.46,
+      "clo_prc": 514.46,
+      "acum_turnover": 39836884094.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:17",
+      "opn_prc": 514.39,
+      "high_prc": 514.4,
+      "low_prc": 514.27,
+      "clo_prc": 514.31,
+      "acum_turnover": 39981828480.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:18",
+      "opn_prc": 514.21,
+      "high_prc": 514.32,
+      "low_prc": 514.18,
+      "clo_prc": 514.18,
+      "acum_turnover": 40192880048.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:19",
+      "opn_prc": 514.11,
+      "high_prc": 514.11,
+      "low_prc": 513.92,
+      "clo_prc": 513.92,
+      "acum_turnover": 40415551546.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:20",
+      "opn_prc": 513.83,
+      "high_prc": 513.87,
+      "low_prc": 513.81,
+      "clo_prc": 513.82,
+      "acum_turnover": 40632233905.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:21",
+      "opn_prc": 513.8,
+      "high_prc": 513.88,
+      "low_prc": 513.64,
+      "clo_prc": 513.64,
+      "acum_turnover": 40830191545.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:22",
+      "opn_prc": 513.68,
+      "high_prc": 513.68,
+      "low_prc": 513.41,
+      "clo_prc": 513.41,
+      "acum_turnover": 41020229738.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:23",
+      "opn_prc": 513.4,
+      "high_prc": 513.48,
+      "low_prc": 513.4,
+      "clo_prc": 513.47,
+      "acum_turnover": 41238600547.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:24",
+      "opn_prc": 513.41,
+      "high_prc": 513.45,
+      "low_prc": 513.39,
+      "clo_prc": 513.39,
+      "acum_turnover": 41376828002.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:25",
+      "opn_prc": 513.39,
+      "high_prc": 513.39,
+      "low_prc": 513.22,
+      "clo_prc": 513.25,
+      "acum_turnover": 41570322590.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:26",
+      "opn_prc": 513.25,
+      "high_prc": 513.29,
+      "low_prc": 513.24,
+      "clo_prc": 513.24,
+      "acum_turnover": 41822712613.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:27",
+      "opn_prc": 513.24,
+      "high_prc": 513.24,
+      "low_prc": 512.92,
+      "clo_prc": 512.94,
+      "acum_turnover": 42150506161.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:28",
+      "opn_prc": 512.96,
+      "high_prc": 513.05,
+      "low_prc": 512.96,
+      "clo_prc": 513.04,
+      "acum_turnover": 42393375082.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:29",
+      "opn_prc": 512.96,
+      "high_prc": 513.03,
+      "low_prc": 512.96,
+      "clo_prc": 513.03,
+      "acum_turnover": 42587709257.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "11:30",
+      "opn_prc": 513.03,
+      "high_prc": 513.1,
+      "low_prc": 513.02,
+      "clo_prc": 513.06,
+      "acum_turnover": 42796301887.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:01",
+      "opn_prc": 513.06,
+      "high_prc": 513.29,
+      "low_prc": 513.06,
+      "clo_prc": 513.16,
+      "acum_turnover": 43210461178.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:02",
+      "opn_prc": 513.15,
+      "high_prc": 513.4,
+      "low_prc": 513.15,
+      "clo_prc": 513.4,
+      "acum_turnover": 43433968285.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:03",
+      "opn_prc": 513.33,
+      "high_prc": 513.54,
+      "low_prc": 513.32,
+      "clo_prc": 513.54,
+      "acum_turnover": 43743651592.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:04",
+      "opn_prc": 513.53,
+      "high_prc": 513.54,
+      "low_prc": 513.38,
+      "clo_prc": 513.38,
+      "acum_turnover": 43983785467.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:05",
+      "opn_prc": 513.38,
+      "high_prc": 513.38,
+      "low_prc": 513.29,
+      "clo_prc": 513.34,
+      "acum_turnover": 44191426858.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:06",
+      "opn_prc": 513.32,
+      "high_prc": 513.48,
+      "low_prc": 513.32,
+      "clo_prc": 513.48,
+      "acum_turnover": 44401522254.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:07",
+      "opn_prc": 513.48,
+      "high_prc": 513.73,
+      "low_prc": 513.43,
+      "clo_prc": 513.73,
+      "acum_turnover": 44577340304.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:08",
+      "opn_prc": 513.75,
+      "high_prc": 513.78,
+      "low_prc": 513.62,
+      "clo_prc": 513.64,
+      "acum_turnover": 44833901261.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:09",
+      "opn_prc": 513.63,
+      "high_prc": 513.64,
+      "low_prc": 513.57,
+      "clo_prc": 513.64,
+      "acum_turnover": 45022172379.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:10",
+      "opn_prc": 513.7,
+      "high_prc": 513.81,
+      "low_prc": 513.68,
+      "clo_prc": 513.8,
+      "acum_turnover": 45215349367.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:11",
+      "opn_prc": 513.75,
+      "high_prc": 513.75,
+      "low_prc": 513.54,
+      "clo_prc": 513.54,
+      "acum_turnover": 45412734372.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:12",
+      "opn_prc": 513.57,
+      "high_prc": 513.8,
+      "low_prc": 513.57,
+      "clo_prc": 513.8,
+      "acum_turnover": 45626788122.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:13",
+      "opn_prc": 513.81,
+      "high_prc": 513.81,
+      "low_prc": 513.7,
+      "clo_prc": 513.7,
+      "acum_turnover": 45876666545.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:14",
+      "opn_prc": 513.62,
+      "high_prc": 513.62,
+      "low_prc": 513.51,
+      "clo_prc": 513.62,
+      "acum_turnover": 46092303446.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:15",
+      "opn_prc": 513.64,
+      "high_prc": 513.9,
+      "low_prc": 513.62,
+      "clo_prc": 513.9,
+      "acum_turnover": 46295567217.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:16",
+      "opn_prc": 513.95,
+      "high_prc": 514.39,
+      "low_prc": 513.95,
+      "clo_prc": 514.39,
+      "acum_turnover": 46689260693.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:17",
+      "opn_prc": 514.45,
+      "high_prc": 514.58,
+      "low_prc": 514.45,
+      "clo_prc": 514.57,
+      "acum_turnover": 46988238011.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:18",
+      "opn_prc": 514.56,
+      "high_prc": 514.57,
+      "low_prc": 514.16,
+      "clo_prc": 514.16,
+      "acum_turnover": 47345865675.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:19",
+      "opn_prc": 514.16,
+      "high_prc": 514.4,
+      "low_prc": 514.14,
+      "clo_prc": 514.4,
+      "acum_turnover": 47604002460.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:20",
+      "opn_prc": 514.38,
+      "high_prc": 514.38,
+      "low_prc": 514.2,
+      "clo_prc": 514.2,
+      "acum_turnover": 47867937281.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:21",
+      "opn_prc": 514.2,
+      "high_prc": 514.22,
+      "low_prc": 514.17,
+      "clo_prc": 514.19,
+      "acum_turnover": 48089869657.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:22",
+      "opn_prc": 514.21,
+      "high_prc": 514.23,
+      "low_prc": 514.19,
+      "clo_prc": 514.22,
+      "acum_turnover": 48271393682.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:23",
+      "opn_prc": 514.26,
+      "high_prc": 514.32,
+      "low_prc": 514.21,
+      "clo_prc": 514.21,
+      "acum_turnover": 48442480828.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:24",
+      "opn_prc": 514.21,
+      "high_prc": 514.21,
+      "low_prc": 514.07,
+      "clo_prc": 514.09,
+      "acum_turnover": 48610132658.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:25",
+      "opn_prc": 514.1,
+      "high_prc": 514.21,
+      "low_prc": 514.1,
+      "clo_prc": 514.21,
+      "acum_turnover": 48826483500.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:26",
+      "opn_prc": 514.19,
+      "high_prc": 514.34,
+      "low_prc": 514.18,
+      "clo_prc": 514.34,
+      "acum_turnover": 49024358895.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:27",
+      "opn_prc": 514.37,
+      "high_prc": 514.53,
+      "low_prc": 514.37,
+      "clo_prc": 514.53,
+      "acum_turnover": 49247920835.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:28",
+      "opn_prc": 514.57,
+      "high_prc": 514.8,
+      "low_prc": 514.57,
+      "clo_prc": 514.65,
+      "acum_turnover": 49557780223.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:29",
+      "opn_prc": 514.69,
+      "high_prc": 514.97,
+      "low_prc": 514.69,
+      "clo_prc": 514.96,
+      "acum_turnover": 49797034964.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:30",
+      "opn_prc": 514.98,
+      "high_prc": 515.04,
+      "low_prc": 514.98,
+      "clo_prc": 515.03,
+      "acum_turnover": 50038248569.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:31",
+      "opn_prc": 514.97,
+      "high_prc": 515.08,
+      "low_prc": 514.95,
+      "clo_prc": 515.08,
+      "acum_turnover": 50289880060.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:32",
+      "opn_prc": 515.12,
+      "high_prc": 515.15,
+      "low_prc": 515.1,
+      "clo_prc": 515.11,
+      "acum_turnover": 50548103309.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:33",
+      "opn_prc": 515.15,
+      "high_prc": 515.16,
+      "low_prc": 514.9,
+      "clo_prc": 514.9,
+      "acum_turnover": 50791341020.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:34",
+      "opn_prc": 514.99,
+      "high_prc": 515.15,
+      "low_prc": 514.99,
+      "clo_prc": 515.15,
+      "acum_turnover": 51040098899.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:35",
+      "opn_prc": 515.14,
+      "high_prc": 515.14,
+      "low_prc": 514.83,
+      "clo_prc": 514.83,
+      "acum_turnover": 51281329608.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:36",
+      "opn_prc": 514.75,
+      "high_prc": 514.96,
+      "low_prc": 514.71,
+      "clo_prc": 514.96,
+      "acum_turnover": 51541366333.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:37",
+      "opn_prc": 514.97,
+      "high_prc": 515.04,
+      "low_prc": 514.91,
+      "clo_prc": 515.04,
+      "acum_turnover": 51739728177.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:38",
+      "opn_prc": 515.06,
+      "high_prc": 515.18,
+      "low_prc": 515.04,
+      "clo_prc": 515.18,
+      "acum_turnover": 51951642806.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:39",
+      "opn_prc": 515.21,
+      "high_prc": 515.21,
+      "low_prc": 515.16,
+      "clo_prc": 515.19,
+      "acum_turnover": 52143396922.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:40",
+      "opn_prc": 515.25,
+      "high_prc": 515.45,
+      "low_prc": 515.25,
+      "clo_prc": 515.45,
+      "acum_turnover": 52389454167.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:41",
+      "opn_prc": 515.52,
+      "high_prc": 515.65,
+      "low_prc": 515.52,
+      "clo_prc": 515.65,
+      "acum_turnover": 52761992917.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:42",
+      "opn_prc": 515.63,
+      "high_prc": 515.63,
+      "low_prc": 515.52,
+      "clo_prc": 515.52,
+      "acum_turnover": 52950878953.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:43",
+      "opn_prc": 515.55,
+      "high_prc": 515.62,
+      "low_prc": 515.55,
+      "clo_prc": 515.62,
+      "acum_turnover": 53254480235.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:44",
+      "opn_prc": 515.6,
+      "high_prc": 515.6,
+      "low_prc": 515.41,
+      "clo_prc": 515.41,
+      "acum_turnover": 53442048947.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:45",
+      "opn_prc": 515.42,
+      "high_prc": 515.58,
+      "low_prc": 515.42,
+      "clo_prc": 515.58,
+      "acum_turnover": 53633524206.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:46",
+      "opn_prc": 515.61,
+      "high_prc": 515.63,
+      "low_prc": 515.52,
+      "clo_prc": 515.52,
+      "acum_turnover": 53816143025.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:47",
+      "opn_prc": 515.55,
+      "high_prc": 515.6,
+      "low_prc": 515.53,
+      "clo_prc": 515.58,
+      "acum_turnover": 53991977211.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:48",
+      "opn_prc": 515.56,
+      "high_prc": 515.56,
+      "low_prc": 515.31,
+      "clo_prc": 515.31,
+      "acum_turnover": 54189740707.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:49",
+      "opn_prc": 515.31,
+      "high_prc": 515.31,
+      "low_prc": 515.13,
+      "clo_prc": 515.13,
+      "acum_turnover": 54373178782.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:50",
+      "opn_prc": 515.1,
+      "high_prc": 515.15,
+      "low_prc": 515.08,
+      "clo_prc": 515.08,
+      "acum_turnover": 54555615233.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:51",
+      "opn_prc": 515.05,
+      "high_prc": 515.05,
+      "low_prc": 515.01,
+      "clo_prc": 515.04,
+      "acum_turnover": 54763082196.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:52",
+      "opn_prc": 515.01,
+      "high_prc": 515.09,
+      "low_prc": 515.01,
+      "clo_prc": 515.03,
+      "acum_turnover": 54921220228.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:53",
+      "opn_prc": 515.0,
+      "high_prc": 515.0,
+      "low_prc": 514.89,
+      "clo_prc": 514.9,
+      "acum_turnover": 55077730451.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:54",
+      "opn_prc": 514.92,
+      "high_prc": 515.04,
+      "low_prc": 514.92,
+      "clo_prc": 515.03,
+      "acum_turnover": 55206600727.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:55",
+      "opn_prc": 515.06,
+      "high_prc": 515.09,
+      "low_prc": 515.04,
+      "clo_prc": 515.08,
+      "acum_turnover": 55382480959.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:56",
+      "opn_prc": 515.1,
+      "high_prc": 515.1,
+      "low_prc": 515.07,
+      "clo_prc": 515.1,
+      "acum_turnover": 55520995520.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:57",
+      "opn_prc": 515.09,
+      "high_prc": 515.09,
+      "low_prc": 514.83,
+      "clo_prc": 514.83,
+      "acum_turnover": 55683613406.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:58",
+      "opn_prc": 514.83,
+      "high_prc": 514.83,
+      "low_prc": 514.77,
+      "clo_prc": 514.79,
+      "acum_turnover": 55831194227.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "13:59",
+      "opn_prc": 514.83,
+      "high_prc": 514.83,
+      "low_prc": 514.6,
+      "clo_prc": 514.6,
+      "acum_turnover": 55996111669.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:00",
+      "opn_prc": 514.6,
+      "high_prc": 514.61,
+      "low_prc": 514.41,
+      "clo_prc": 514.41,
+      "acum_turnover": 56179211965.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:01",
+      "opn_prc": 514.38,
+      "high_prc": 514.38,
+      "low_prc": 514.28,
+      "clo_prc": 514.33,
+      "acum_turnover": 56381688467.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:02",
+      "opn_prc": 514.35,
+      "high_prc": 514.36,
+      "low_prc": 514.28,
+      "clo_prc": 514.29,
+      "acum_turnover": 56559490342.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:03",
+      "opn_prc": 514.28,
+      "high_prc": 514.28,
+      "low_prc": 514.08,
+      "clo_prc": 514.08,
+      "acum_turnover": 56791385448.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:04",
+      "opn_prc": 514.09,
+      "high_prc": 514.1,
+      "low_prc": 514.0,
+      "clo_prc": 514.1,
+      "acum_turnover": 57070771335.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:05",
+      "opn_prc": 514.09,
+      "high_prc": 514.19,
+      "low_prc": 514.08,
+      "clo_prc": 514.19,
+      "acum_turnover": 57294442371.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:06",
+      "opn_prc": 514.19,
+      "high_prc": 514.29,
+      "low_prc": 514.19,
+      "clo_prc": 514.21,
+      "acum_turnover": 57511626393.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:07",
+      "opn_prc": 514.21,
+      "high_prc": 514.21,
+      "low_prc": 514.07,
+      "clo_prc": 514.09,
+      "acum_turnover": 57682305685.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:08",
+      "opn_prc": 514.11,
+      "high_prc": 514.25,
+      "low_prc": 514.11,
+      "clo_prc": 514.25,
+      "acum_turnover": 57866162625.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:09",
+      "opn_prc": 514.26,
+      "high_prc": 514.28,
+      "low_prc": 514.23,
+      "clo_prc": 514.24,
+      "acum_turnover": 58047391326.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:10",
+      "opn_prc": 514.1,
+      "high_prc": 514.17,
+      "low_prc": 514.1,
+      "clo_prc": 514.17,
+      "acum_turnover": 58218171770.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:11",
+      "opn_prc": 514.14,
+      "high_prc": 514.17,
+      "low_prc": 514.12,
+      "clo_prc": 514.15,
+      "acum_turnover": 58396942947.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:12",
+      "opn_prc": 514.15,
+      "high_prc": 514.15,
+      "low_prc": 514.06,
+      "clo_prc": 514.06,
+      "acum_turnover": 58567713195.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:13",
+      "opn_prc": 514.07,
+      "high_prc": 514.08,
+      "low_prc": 514.04,
+      "clo_prc": 514.07,
+      "acum_turnover": 58735462472.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:14",
+      "opn_prc": 514.03,
+      "high_prc": 514.08,
+      "low_prc": 514.03,
+      "clo_prc": 514.04,
+      "acum_turnover": 58917278602.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:15",
+      "opn_prc": 514.1,
+      "high_prc": 514.1,
+      "low_prc": 513.98,
+      "clo_prc": 514.01,
+      "acum_turnover": 59108058721.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:16",
+      "opn_prc": 514.01,
+      "high_prc": 514.04,
+      "low_prc": 513.95,
+      "clo_prc": 513.95,
+      "acum_turnover": 59325747905.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:17",
+      "opn_prc": 513.95,
+      "high_prc": 514.01,
+      "low_prc": 513.92,
+      "clo_prc": 514.01,
+      "acum_turnover": 59525502144.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:18",
+      "opn_prc": 513.96,
+      "high_prc": 513.96,
+      "low_prc": 513.87,
+      "clo_prc": 513.93,
+      "acum_turnover": 59703382489.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:19",
+      "opn_prc": 513.93,
+      "high_prc": 514.04,
+      "low_prc": 513.93,
+      "clo_prc": 514.04,
+      "acum_turnover": 59887107384.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:20",
+      "opn_prc": 514.05,
+      "high_prc": 514.13,
+      "low_prc": 514.05,
+      "clo_prc": 514.13,
+      "acum_turnover": 60031543157.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:21",
+      "opn_prc": 514.12,
+      "high_prc": 514.19,
+      "low_prc": 514.12,
+      "clo_prc": 514.19,
+      "acum_turnover": 60180570887.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:22",
+      "opn_prc": 514.22,
+      "high_prc": 514.38,
+      "low_prc": 514.21,
+      "clo_prc": 514.38,
+      "acum_turnover": 60373882746.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:23",
+      "opn_prc": 514.4,
+      "high_prc": 514.49,
+      "low_prc": 514.39,
+      "clo_prc": 514.43,
+      "acum_turnover": 60519705685.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:24",
+      "opn_prc": 514.4,
+      "high_prc": 514.49,
+      "low_prc": 514.38,
+      "clo_prc": 514.49,
+      "acum_turnover": 60671524211.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:25",
+      "opn_prc": 514.46,
+      "high_prc": 514.48,
+      "low_prc": 514.43,
+      "clo_prc": 514.43,
+      "acum_turnover": 60810332117.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:26",
+      "opn_prc": 514.41,
+      "high_prc": 514.41,
+      "low_prc": 514.35,
+      "clo_prc": 514.36,
+      "acum_turnover": 60978781936.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:27",
+      "opn_prc": 514.38,
+      "high_prc": 514.43,
+      "low_prc": 514.36,
+      "clo_prc": 514.42,
+      "acum_turnover": 61163802089.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:28",
+      "opn_prc": 514.43,
+      "high_prc": 514.44,
+      "low_prc": 514.26,
+      "clo_prc": 514.28,
+      "acum_turnover": 61353186821.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:29",
+      "opn_prc": 514.29,
+      "high_prc": 514.33,
+      "low_prc": 514.29,
+      "clo_prc": 514.33,
+      "acum_turnover": 61482653075.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:30",
+      "opn_prc": 514.35,
+      "high_prc": 514.46,
+      "low_prc": 514.35,
+      "clo_prc": 514.37,
+      "acum_turnover": 61654534414.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:31",
+      "opn_prc": 514.42,
+      "high_prc": 514.61,
+      "low_prc": 514.42,
+      "clo_prc": 514.61,
+      "acum_turnover": 61868489958.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:32",
+      "opn_prc": 514.62,
+      "high_prc": 514.71,
+      "low_prc": 514.58,
+      "clo_prc": 514.7,
+      "acum_turnover": 62051629619.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:33",
+      "opn_prc": 514.69,
+      "high_prc": 514.71,
+      "low_prc": 514.66,
+      "clo_prc": 514.71,
+      "acum_turnover": 62222285985.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:34",
+      "opn_prc": 514.73,
+      "high_prc": 514.78,
+      "low_prc": 514.71,
+      "clo_prc": 514.78,
+      "acum_turnover": 62414314794.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:35",
+      "opn_prc": 514.78,
+      "high_prc": 514.8,
+      "low_prc": 514.71,
+      "clo_prc": 514.73,
+      "acum_turnover": 62594388819.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:36",
+      "opn_prc": 514.74,
+      "high_prc": 514.88,
+      "low_prc": 514.74,
+      "clo_prc": 514.88,
+      "acum_turnover": 62787354950.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:37",
+      "opn_prc": 514.88,
+      "high_prc": 514.93,
+      "low_prc": 514.88,
+      "clo_prc": 514.92,
+      "acum_turnover": 62984304204.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:38",
+      "opn_prc": 514.92,
+      "high_prc": 514.92,
+      "low_prc": 514.88,
+      "clo_prc": 514.91,
+      "acum_turnover": 63157613470.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:39",
+      "opn_prc": 514.9,
+      "high_prc": 514.95,
+      "low_prc": 514.9,
+      "clo_prc": 514.94,
+      "acum_turnover": 63355294358.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:40",
+      "opn_prc": 514.95,
+      "high_prc": 514.95,
+      "low_prc": 514.85,
+      "clo_prc": 514.86,
+      "acum_turnover": 63598196202.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:41",
+      "opn_prc": 514.74,
+      "high_prc": 514.75,
+      "low_prc": 514.71,
+      "clo_prc": 514.73,
+      "acum_turnover": 63860265372.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:42",
+      "opn_prc": 514.73,
+      "high_prc": 514.82,
+      "low_prc": 514.73,
+      "clo_prc": 514.8,
+      "acum_turnover": 64082107193.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:43",
+      "opn_prc": 514.78,
+      "high_prc": 514.78,
+      "low_prc": 514.73,
+      "clo_prc": 514.76,
+      "acum_turnover": 64276700827.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:44",
+      "opn_prc": 514.76,
+      "high_prc": 514.78,
+      "low_prc": 514.75,
+      "clo_prc": 514.77,
+      "acum_turnover": 64456123222.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:45",
+      "opn_prc": 514.75,
+      "high_prc": 514.78,
+      "low_prc": 514.73,
+      "clo_prc": 514.73,
+      "acum_turnover": 64626698118.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:46",
+      "opn_prc": 514.73,
+      "high_prc": 514.73,
+      "low_prc": 514.67,
+      "clo_prc": 514.67,
+      "acum_turnover": 64894534516.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:47",
+      "opn_prc": 514.66,
+      "high_prc": 514.81,
+      "low_prc": 514.66,
+      "clo_prc": 514.79,
+      "acum_turnover": 65070930253.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:48",
+      "opn_prc": 514.78,
+      "high_prc": 514.8,
+      "low_prc": 514.76,
+      "clo_prc": 514.8,
+      "acum_turnover": 65249435155.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:49",
+      "opn_prc": 514.8,
+      "high_prc": 514.85,
+      "low_prc": 514.77,
+      "clo_prc": 514.77,
+      "acum_turnover": 65501639986.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:50",
+      "opn_prc": 514.77,
+      "high_prc": 514.86,
+      "low_prc": 514.77,
+      "clo_prc": 514.85,
+      "acum_turnover": 65679788595.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:51",
+      "opn_prc": 514.83,
+      "high_prc": 514.88,
+      "low_prc": 514.73,
+      "clo_prc": 514.88,
+      "acum_turnover": 65947438354.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:52",
+      "opn_prc": 514.88,
+      "high_prc": 515.04,
+      "low_prc": 514.86,
+      "clo_prc": 515.04,
+      "acum_turnover": 66202464641.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:53",
+      "opn_prc": 515.02,
+      "high_prc": 515.02,
+      "low_prc": 514.78,
+      "clo_prc": 514.78,
+      "acum_turnover": 66465551306.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:54",
+      "opn_prc": 514.77,
+      "high_prc": 514.79,
+      "low_prc": 514.7,
+      "clo_prc": 514.72,
+      "acum_turnover": 66678277357.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:55",
+      "opn_prc": 514.73,
+      "high_prc": 514.73,
+      "low_prc": 514.55,
+      "clo_prc": 514.55,
+      "acum_turnover": 66939926763.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:56",
+      "opn_prc": 514.54,
+      "high_prc": 514.54,
+      "low_prc": 514.44,
+      "clo_prc": 514.44,
+      "acum_turnover": 67270265399.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:57",
+      "opn_prc": 514.45,
+      "high_prc": 514.46,
+      "low_prc": 514.42,
+      "clo_prc": 514.44,
+      "acum_turnover": 67493012700.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:58",
+      "opn_prc": 514.43,
+      "high_prc": 514.45,
+      "low_prc": 514.42,
+      "clo_prc": 514.42,
+      "acum_turnover": 67607023975.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "14:59",
+      "opn_prc": 514.42,
+      "high_prc": 514.42,
+      "low_prc": 514.39,
+      "clo_prc": 514.42,
+      "acum_turnover": 67688455493.0
+    },
+    {
+      "sec_code": "000832",
+      "sec_shrt_nm": "中证转债",
+      "k_tm": "15:00",
+      "opn_prc": 514.41,
+      "high_prc": 514.44,
+      "low_prc": 514.41,
+      "clo_prc": 514.44,
+      "acum_turnover": 67927185243.0
+    }
+  ]
+}
